@@ -1,0 +1,52 @@
+{
+  "n": 133,
+  "parts": [
+    {
+      "file": "part-0000.json.gz",
+      "sha256": "4e9064b93d2fbe5858c151e7daaf58adfa9e035c03c50fa7bcb39d3bd44dd645",
+      "n": 16
+    },
+    {
+      "file": "part-0016.json.gz",
+      "sha256": "ad6b78d25f337c54458632bc32680a1b7a0f19b4dd3071e4be1e654ef34adc63",
+      "n": 16
+    },
+    {
+      "file": "part-0032.json.gz",
+      "sha256": "e3d5a0eb8d83006c167003837bd5a59d2fd8031c75a0d55a41ba1ca3bf028f73",
+      "n": 16
+    },
+    {
+      "file": "part-0048.json.gz",
+      "sha256": "c494c9e1dacc0a736cd9f94277909f05369c7ff340b16c3452f5e7ae88092dcd",
+      "n": 16
+    },
+    {
+      "file": "part-0064.json.gz",
+      "sha256": "31de29b0550d75add612d6c0ec925b424d2aa15de2ea8c8171c56e1da22ba2ef",
+      "n": 16
+    },
+    {
+      "file": "part-0080.json.gz",
+      "sha256": "3b559f58d012490131d3377d526135aa9116ee7626c0e15de3027e3636f1c127",
+      "n": 16
+    },
+    {
+      "file": "part-0096.json.gz",
+      "sha256": "fee711d03ebd8e407a2fe9156c844e3d42a0c2621c0dc3e6e55e95403f6ddf8e",
+      "n": 16
+    },
+    {
+      "file": "part-0112.json.gz",
+      "sha256": "4231468c25f3d6792f9506ee41db9477ea666a3d0a8304c06129c87b581c89b9",
+      "n": 16
+    },
+    {
+      "file": "part-0128.json.gz",
+      "sha256": "6450de0a94fd4452cd9b7d2bbb86771140782e44c39eeee77bd532a47b4e186b",
+      "n": 5
+    }
+  ],
+  "generation_manifest_sha256": "001fd8ed780be1f7ccb69d5190d2b657731838da850db906a43238f51c0ac77f",
+  "judge_config_sha256": "87c854a179b1da4ee46e1e9b7af5a5ff2a0c0ca623a80a85036ef4eba4a18191"
+}

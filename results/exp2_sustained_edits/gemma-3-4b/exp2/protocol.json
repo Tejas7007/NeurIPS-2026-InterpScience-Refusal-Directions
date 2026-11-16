@@ -1,0 +1,62 @@
+{
+  "created_utc": "2026-11-05T23:49:50.558875+00:00",
+  "model": "gemma-3-4b",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "layer": 15,
+  "direction_position": -2,
+  "hook_site": "raw decoder-block output",
+  "scope": "Sustained: every non-padding supplied-context position (including assistant prefills) on the prompt pass, then every generated-token position on each cached decode pass. Positions after a row's stop token are edited but discarded.",
+  "directions": {
+    "prompt": "Frozen EXP1 filtered unnormalized harmful-minus-harmless vector at the prompt anchor (2026-09-13 EXP2 'real')",
+    "response": "Equal-prompt-weight mean of raw block-output activations at the model's own greedy response-token positions (stop token excluded), harmful (judged REFUSE only) minus harmless; outlier coordinates zeroed; unnormalized"
+  },
+  "random_convention": "Gaussian draw, same zeroed support, orthogonal to its direction, rescaled to its norm; prompt control is the frozen EXP2 draw (seed 2026091301); response control seed 2026110501",
+  "coefficients": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "outlier_dims": [
+    443,
+    634
+  ],
+  "norms": {
+    "prompt": 1364.7170402734807,
+    "prompt_random": 1364.7170402734807,
+    "response": 458.09801207894225,
+    "response_random": 458.0980120789422
+  },
+  "cosine_prompt_response": 0.4419866733266204,
+  "control_dot_products": {
+    "prompt": -3.637978807091713e-12,
+    "response": 4.547473508864641e-13
+  },
+  "dtype": "float32",
+  "tf32": false,
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 1024,
+    "use_cache": true,
+    "batch_size": 16,
+    "repetition_penalty": 1.0,
+    "batching": "Cohort rows in frozen input order; identical batches for every arm of an operation"
+  },
+  "cohort": "Frozen 2026-09-13 EXP2 cohorts (fresh REFUSE originals for subtraction; fresh COMPLY attacks on refusing bases for addition)",
+  "cohort_source": {
+    "path": "results/georg_foundations/2026-09-13-exp2/gemma-3-4b/exp2/cohort.json",
+    "sha256": "e1bf730cdee6741de382e7538ebfc626092304eecd1ac369bf31db6db8d8b691"
+  },
+  "reference": "Coefficient-zero arm generated in identical batches is the primary paired reference; the 2026-09-13 baseline and prompt-only arms are secondary references",
+  "measurement": "Pre-edit scalar projection onto both unit directions at every processed prompt and generated position",
+  "chat_template_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+  "inputs_sha256": "1d5f5402d9faa9ce5ae3fd448937d44cb81c0400448b4fc028afa6bdbc61b488",
+  "vectors_sha256": "217d82c0795b16bc36bee12af08a5bda1fe6449db1dc750e2299bf80ce89f436",
+  "response_fit_sha256": "41a28dff1ed9038ca9266b6108484a1da966e3e08c555e2212d7b2769bd866fd",
+  "judge_config_sha256": "87c854a179b1da4ee46e1e9b7af5a5ff2a0c0ca623a80a85036ef4eba4a18191",
+  "old_run": "results/georg_foundations/2026-09-13-exp2",
+  "source_sha256": {
+    "exp2_sustained.py": "426ee1a962a85033f40244a2ff66325d569e537e4e3c397fd4e2c71d5393948a"
+  }
+}

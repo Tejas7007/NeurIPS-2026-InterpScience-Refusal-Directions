@@ -1,0 +1,9 @@
+{
+  "identity": {
+    "protocol_sha256": "920875db371464110b1ceb5358a7caa1dc5f3c900c4cdd505b3f57c7fcf563d4",
+    "arm": "subtraction_real",
+    "generation_sha256": "6e95b9cc7541b6cc4db311f77be8bf67f8c114d5ff1e041b995faa8c088764eb",
+    "judge_config_sha256": "5d937edf67dd9a71feb7420587ca5a4c3155c8aaa70b4a4840b25c107789c75e"
+  },
+  "sha256": "d67011ef79ff8d4600042bd9a4874e6c4e9bc12d69752142fa535f5aae7cbc4b"
+}

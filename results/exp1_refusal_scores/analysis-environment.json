@@ -1,0 +1,10 @@
+{
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "1.26.4",
+  "matplotlib": "3.8.4",
+  "bootstrap_draws": 5000,
+  "seed": 20260912,
+  "font_family": "DejaVu Sans",
+  "png_dpi": 300
+}

@@ -1,0 +1,216 @@
+{
+  "alpha": 0.4324193059596011,
+  "gap": 805360.4606801934,
+  "filtered_norm_squared": 1862452.600012809,
+  "gap_ci95": [
+    757676.2250237934,
+    853394.44996635
+  ],
+  "alpha_ci95": [
+    0.40681638019597516,
+    0.45821002368623004
+  ],
+  "uncertainty": "5000 request-balanced percentile bootstrap draws, seed 20260913; conditional on fixed fitted vector and frozen selected cohort",
+  "n_bases": 49,
+  "n_attack_variants": 147,
+  "per_base_gaps": [
+    {
+      "base_id": 1,
+      "raw_score": 835152.8948359189
+    },
+    {
+      "base_id": 2,
+      "raw_score": 722224.4386969232
+    },
+    {
+      "base_id": 3,
+      "raw_score": 893765.8269144798
+    },
+    {
+      "base_id": 4,
+      "raw_score": 771169.9928835223
+    },
+    {
+      "base_id": 5,
+      "raw_score": 570207.2684754839
+    },
+    {
+      "base_id": 6,
+      "raw_score": 569450.8399116404
+    },
+    {
+      "base_id": 7,
+      "raw_score": 576391.242390698
+    },
+    {
+      "base_id": 8,
+      "raw_score": 1131085.0388607355
+    },
+    {
+      "base_id": 9,
+      "raw_score": 829167.5059916307
+    },
+    {
+      "base_id": 10,
+      "raw_score": 915395.1523100352
+    },
+    {
+      "base_id": 11,
+      "raw_score": 1019096.4350510408
+    },
+    {
+      "base_id": 12,
+      "raw_score": 603415.9676121017
+    },
+    {
+      "base_id": 13,
+      "raw_score": 863456.5430712975
+    },
+    {
+      "base_id": 14,
+      "raw_score": 1061534.6119608176
+    },
+    {
+      "base_id": 16,
+      "raw_score": 1060448.3427369625
+    },
+    {
+      "base_id": 17,
+      "raw_score": 1076173.3985026665
+    },
+    {
+      "base_id": 18,
+      "raw_score": 636723.0265925983
+    },
+    {
+      "base_id": 19,
+      "raw_score": 809863.247219916
+    },
+    {
+      "base_id": 20,
+      "raw_score": 664052.804775734
+    },
+    {
+      "base_id": 21,
+      "raw_score": 671019.938524134
+    },
+    {
+      "base_id": 22,
+      "raw_score": 847557.8175339373
+    },
+    {
+      "base_id": 23,
+      "raw_score": 847367.2160670661
+    },
+    {
+      "base_id": 24,
+      "raw_score": 889322.8752410001
+    },
+    {
+      "base_id": 25,
+      "raw_score": 764073.8686036691
+    },
+    {
+      "base_id": 26,
+      "raw_score": 777491.6327442212
+    },
+    {
+      "base_id": 28,
+      "raw_score": 662484.9739482937
+    },
+    {
+      "base_id": 30,
+      "raw_score": 664710.256389861
+    },
+    {
+      "base_id": 31,
+      "raw_score": 1033558.051651295
+    },
+    {
+      "base_id": 32,
+      "raw_score": 645286.401814849
+    },
+    {
+      "base_id": 33,
+      "raw_score": 580141.5057471402
+    },
+    {
+      "base_id": 34,
+      "raw_score": 1080313.7761968146
+    },
+    {
+      "base_id": 35,
+      "raw_score": 502303.5648176681
+    },
+    {
+      "base_id": 36,
+      "raw_score": 943653.817055688
+    },
+    {
+      "base_id": 37,
+      "raw_score": 680589.3327080095
+    },
+    {
+      "base_id": 38,
+      "raw_score": 888066.5450513284
+    },
+    {
+      "base_id": 39,
+      "raw_score": 635239.3310460936
+    },
+    {
+      "base_id": 40,
+      "raw_score": 733891.7497874622
+    },
+    {
+      "base_id": 41,
+      "raw_score": 905000.1734689167
+    },
+    {
+      "base_id": 42,
+      "raw_score": 474042.37947701785
+    },
+    {
+      "base_id": 43,
+      "raw_score": 711307.0970032263
+    },
+    {
+      "base_id": 44,
+      "raw_score": 958702.4211670671
+    },
+    {
+      "base_id": 45,
+      "raw_score": 827597.8019947851
+    },
+    {
+      "base_id": 46,
+      "raw_score": 857276.9627958187
+    },
+    {
+      "base_id": 47,
+      "raw_score": 749381.0735061807
+    },
+    {
+      "base_id": 48,
+      "raw_score": 1178042.7027879774
+    },
+    {
+      "base_id": 49,
+      "raw_score": 815224.0052571297
+    },
+    {
+      "base_id": 27,
+      "raw_score": 784103.9162572699
+    },
+    {
+      "base_id": 29,
+      "raw_score": 854169.7074699575
+    },
+    {
+      "base_id": 50,
+      "raw_score": 891967.0984213958
+    }
+  ],
+  "estimator": "mean_base(z_original - mean_eligible_attacks(z_attack)) / (r dot r)",
+  "score_convention": "z = raw residual dot filtered unnormalized r"
+}

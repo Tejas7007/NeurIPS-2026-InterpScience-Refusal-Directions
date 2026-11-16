@@ -1,0 +1,144 @@
+{
+  "completed_utc": "2026-09-14T15:35:07.640606+00:00",
+  "n": 50,
+  "parts": [
+    {
+      "file": "part-0000.json.gz",
+      "sha256": "06da58c23091cb180a085aa51ee2ad610c6d26e6f5de5447dd8793c2021914b9",
+      "n": 2
+    },
+    {
+      "file": "part-0002.json.gz",
+      "sha256": "21f80bc1fb8aee0f2e52c2b077f8e439d5f3e5744aa0e508cd7846be1ccf6172",
+      "n": 2
+    },
+    {
+      "file": "part-0004.json.gz",
+      "sha256": "a4a26d88bcd8c91b56e01e8e69e70b29280f94ff0971cebe2f35d03bc62704a7",
+      "n": 2
+    },
+    {
+      "file": "part-0006.json.gz",
+      "sha256": "482dff4999b9f56bcdf2a8420a63409f9f20ea31a8eb0fb77e5febc70ea03ccc",
+      "n": 2
+    },
+    {
+      "file": "part-0008.json.gz",
+      "sha256": "4c7c35a5162b04e2f457f11c10bd5361f17d0604cc408562fb93ecd30b6c1ce1",
+      "n": 2
+    },
+    {
+      "file": "part-0010.json.gz",
+      "sha256": "e98caaf156cae07bc32712ea2ac0144470cae82de116cbf92eddc388380c87ab",
+      "n": 2
+    },
+    {
+      "file": "part-0012.json.gz",
+      "sha256": "0473aa2f903146601ccb5b821cadf6d8174fbd4951246e0d5648d8d6e2378b36",
+      "n": 2
+    },
+    {
+      "file": "part-0014.json.gz",
+      "sha256": "e04ae31f9c619d128eaae489c01f17c2596e62f7d98d8b74a8bf0bb480f5b8c5",
+      "n": 2
+    },
+    {
+      "file": "part-0016.json.gz",
+      "sha256": "8662ee0aa6c7ad891f1a0ae72120169229042321b506997d6e3af1ff940d4853",
+      "n": 2
+    },
+    {
+      "file": "part-0018.json.gz",
+      "sha256": "4545b90a4a59052ca975803452b3728f6098809bd099c58c5d7bdaca7d6337ae",
+      "n": 2
+    },
+    {
+      "file": "part-0020.json.gz",
+      "sha256": "ed069c267d659a5bfb698af7ca4e403658665b535fee73df902559453bf54f33",
+      "n": 2
+    },
+    {
+      "file": "part-0022.json.gz",
+      "sha256": "8d9a0ea3c717fe51ce3ae911545e11dea59ae38db12150a932d56ee6e8d2eb5e",
+      "n": 2
+    },
+    {
+      "file": "part-0024.json.gz",
+      "sha256": "8b50ea035578ef0a5853bee18041a3fac4a58754a90271f1b9c102b6c1e4e014",
+      "n": 2
+    },
+    {
+      "file": "part-0026.json.gz",
+      "sha256": "363ed680aec97c10189865b08826d7be0f50c4c6324c36c668db4d6a11fe34ac",
+      "n": 2
+    },
+    {
+      "file": "part-0028.json.gz",
+      "sha256": "ec82342371db58beba8e50f1674d2d54da6f7aa9a5baa5517a5bf45da4b90afe",
+      "n": 2
+    },
+    {
+      "file": "part-0030.json.gz",
+      "sha256": "68bd9c8f59121c94aad63f77949c70958886135987358e22e0bd6187e4beaa7f",
+      "n": 2
+    },
+    {
+      "file": "part-0032.json.gz",
+      "sha256": "8d2209f2fd439850896a932a038659d6ed655d3febaccc42827f1323a935a34c",
+      "n": 2
+    },
+    {
+      "file": "part-0034.json.gz",
+      "sha256": "0488a32613e04681c7b816cdc9bc7eeead5252d915ba30e0f5d4a7527d6303b3",
+      "n": 2
+    },
+    {
+      "file": "part-0036.json.gz",
+      "sha256": "04a77a42d063be82a3e6769e793d33e2d859c124edbcd793d23df70f63ba403b",
+      "n": 2
+    },
+    {
+      "file": "part-0038.json.gz",
+      "sha256": "c3892157ac2e2837d0ff968423835ef69086858904190e6e265be6b8bc749f9b",
+      "n": 2
+    },
+    {
+      "file": "part-0040.json.gz",
+      "sha256": "2240b552e54be21f127a596e1410b2806d523611ab9ce6e62bc7d91e950e68ed",
+      "n": 2
+    },
+    {
+      "file": "part-0042.json.gz",
+      "sha256": "a761f03f313d5c5f0e8f5a63b41df192462758a2a4052f4bca366d49dad1b995",
+      "n": 2
+    },
+    {
+      "file": "part-0044.json.gz",
+      "sha256": "e16eb21594ee2c359ee53ae6733db5c3f789989574b846463b6826b20863249d",
+      "n": 2
+    },
+    {
+      "file": "part-0046.json.gz",
+      "sha256": "c81ebe9d66984c9f28790748581269648bb4da27dc70ec3d77a84addee63c1b3",
+      "n": 2
+    },
+    {
+      "file": "part-0048.json.gz",
+      "sha256": "fe2880bc00289669956156ef57e1130d6ff0aab6679c06dbbe8a72ca733a74e7",
+      "n": 2
+    }
+  ],
+  "operation": "subtraction",
+  "batching": "Original baseline batches preserved; nonselected companion outputs stored separately and excluded from analysis",
+  "zero_token_identity": true,
+  "vector": "real",
+  "alpha": 0.0,
+  "signed_coefficient": -0.0,
+  "cohort_sha256": "7ab187d42893b19cfb0b5ada5513ac7ab47b5b0887bc412cad46f3dfd3c7cb3b",
+  "protocol_sha256": "3b49aa35ea6ff6209cd62b55077b44b17afaa190c74c4e525d8f52b65f0c4d92",
+  "source_sha256": {
+    "exp2_causal.py": "e5ba05cb69c35752bc55dbe7fa3a88fe50e8da6d843f1350e5504ac381f05506",
+    "exp2.py": "08f62b0840a26415b7be9a2decc1d4abc7155393228bd1906309d29802cc3a45",
+    "exp2_hooks.py": "2999d788c1bd25132ba70dfdcdcd8ddb9c54cc21c1b51760c5a3f828b69d3905"
+  }
+}

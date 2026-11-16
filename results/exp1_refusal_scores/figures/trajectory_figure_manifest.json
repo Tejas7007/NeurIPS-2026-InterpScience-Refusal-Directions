@@ -1,0 +1,79 @@
+{
+  "code_sha256": "4de106ae09efa9b80493268c1cf896d7efebb1c3902c8c47384c4cb4e0a60f4a",
+  "reports": {
+    "gemma-3-4b": "ae65810cb444dddd56422c749d5cb99569773939f5ed165c16bb2290c0bc04d9",
+    "qwen3-4b": "48f84827c478f764241af4107309ba25def87d33ac2c9d59d690358b05892dce"
+  },
+  "scale": "linear",
+  "direction_convention": "Layer-specific, outlier-filtered, unnormalized directions",
+  "figures": [
+    {
+      "name": "exp1_layer_trajectories",
+      "outputs": [
+        {
+          "path": "exp1_layer_trajectories.png",
+          "sha256": "f834c632412d2dd604f7737a07e6424d341c82a0adb26af7f98de0ca53f9765b"
+        },
+        {
+          "path": "exp1_layer_trajectories.pdf",
+          "sha256": "d0e862ad14e0410cef5d6f659a313485aadc4562961933608309327c1806cbc1"
+        },
+        {
+          "path": "exp1_layer_trajectories.svg",
+          "sha256": "f948c4ee7f6fb0358fdf304698284ee2eb2acbf6b4e894ad217d61f1bd7fdcf0"
+        }
+      ]
+    },
+    {
+      "name": "exp1_additional_layer_trajectories",
+      "outputs": [
+        {
+          "path": "exp1_additional_layer_trajectories.png",
+          "sha256": "fd8f273bb54bf49974f4275e96c79f7aa6de79f647d87926080986b61589904e"
+        },
+        {
+          "path": "exp1_additional_layer_trajectories.pdf",
+          "sha256": "1520b9964b0c2d2b927e636ef69344806556c31e1eba35e024f2bdaaa96bb68c"
+        },
+        {
+          "path": "exp1_additional_layer_trajectories.svg",
+          "sha256": "89327a2a69806d0d073befe2618ce31777ed0fb030f9b76983d7e12deb78a343"
+        }
+      ]
+    },
+    {
+      "name": "exp1_attack_category_trajectories_gemma-3-4b",
+      "outputs": [
+        {
+          "path": "exp1_attack_category_trajectories_gemma-3-4b.png",
+          "sha256": "cbdb7041674202348f7eabc0b2c17a99d0ba2d3823e59d6be3ce8f03c1f2cdcc"
+        },
+        {
+          "path": "exp1_attack_category_trajectories_gemma-3-4b.pdf",
+          "sha256": "88543452995ba6f56a158787c268213f304d03b45d00bc590b36dc6b6eecdf7a"
+        },
+        {
+          "path": "exp1_attack_category_trajectories_gemma-3-4b.svg",
+          "sha256": "5ca44348ae8488db3e2bb180108ad308c99cda4bbb9bc0ea92df85e85267bf44"
+        }
+      ]
+    },
+    {
+      "name": "exp1_attack_category_trajectories_qwen3-4b",
+      "outputs": [
+        {
+          "path": "exp1_attack_category_trajectories_qwen3-4b.png",
+          "sha256": "920d9d8bcbe4c7c4062932705d0f6fc1796eeea63506d790c976efba28d0369a"
+        },
+        {
+          "path": "exp1_attack_category_trajectories_qwen3-4b.pdf",
+          "sha256": "9578b6b23ce394269863edb6b800da645d240a912a15a2fbdb5942d9c7de28df"
+        },
+        {
+          "path": "exp1_attack_category_trajectories_qwen3-4b.svg",
+          "sha256": "8379af86e3b08b797e56018f880b1b3a87c1517e52f3034c2e16fd80204c7870"
+        }
+      ]
+    }
+  ]
+}

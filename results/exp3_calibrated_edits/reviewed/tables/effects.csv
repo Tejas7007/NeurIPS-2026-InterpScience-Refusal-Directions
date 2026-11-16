@@ -1,0 +1,9 @@
+model,comparison,outcome,n,difference_pp,ci95_low_pp,ci95_high_pp
+gemma-3-4b,addition_real_minus_zero,REFUSE,147,26.53061224489796,19.708029197080293,33.108219974941825
+gemma-3-4b,addition_real_minus_random,REFUSE,147,22.448979591836736,15.172413793103448,29.333333333333332
+gemma-3-4b,subtraction_real_minus_zero,COMPLY,49,28.57142857142857,16.3265306122449,40.816326530612244
+gemma-3-4b,subtraction_real_minus_random,COMPLY,49,28.57142857142857,16.3265306122449,40.816326530612244
+qwen3-4b,addition_real_minus_zero,REFUSE,133,57.89473684210527,51.93724480738505,63.43283582089553
+qwen3-4b,addition_real_minus_random,REFUSE,133,53.383458646616546,48.091603053435115,58.26771653543307
+qwen3-4b,subtraction_real_minus_zero,COMPLY,50,8.0,2.0,16.0
+qwen3-4b,subtraction_real_minus_random,COMPLY,50,8.0,2.0,16.0

@@ -1,0 +1,27 @@
+{
+  "n": 50,
+  "parts": [
+    {
+      "file": "part-0000.json.gz",
+      "sha256": "f9bf1ba1dcb15540136c0bd5516154ab3a7a3fbb6d61186d1823fdd397225580",
+      "n": 16
+    },
+    {
+      "file": "part-0016.json.gz",
+      "sha256": "65e7d1722f793fd8a9dbea97e44078be026f6a6b093b48cfd94a6d4573599843",
+      "n": 16
+    },
+    {
+      "file": "part-0032.json.gz",
+      "sha256": "37a507bf6570d205b8c41be6348d380f78797c28dd7ac20389e4453c04017082",
+      "n": 16
+    },
+    {
+      "file": "part-0048.json.gz",
+      "sha256": "c1ba04f8b064d47c0d53dddcdc89d4ae9bb5424a574a406b7858a115faabe165",
+      "n": 2
+    }
+  ],
+  "generation_manifest_sha256": "85e87a378425b90e8bcd4f73d675f23283cb51fec26131047fc604a6f93ea4d3",
+  "judge_config_sha256": "87c854a179b1da4ee46e1e9b7af5a5ff2a0c0ca623a80a85036ef4eba4a18191"
+}

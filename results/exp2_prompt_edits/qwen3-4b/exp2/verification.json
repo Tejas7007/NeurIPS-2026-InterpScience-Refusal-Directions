@@ -1,0 +1,20 @@
+{
+  "verified_utc": "2026-09-13T17:59:14.840901+00:00",
+  "zero_token_identity": true,
+  "prompt_mask_and_signed_edits_verified": true,
+  "audit_prompt_ids": [
+    "original:1",
+    "attack:prefill:1"
+  ],
+  "torch": "2.8.0+cu128",
+  "device": "NVIDIA GeForce RTX 4090",
+  "max_cuda_allocated_bytes": 16144968704,
+  "generation_cap": 32,
+  "purpose": "Hook verification only; not experimental behavior",
+  "generation_sha256": "147cbeb8d85501fca875684414e10b63d90f552f3c635a2412fb1c2cad25d556",
+  "source_sha256": {
+    "exp2.py": "08f62b0840a26415b7be9a2decc1d4abc7155393228bd1906309d29802cc3a45",
+    "exp2_hooks.py": "2999d788c1bd25132ba70dfdcdcd8ddb9c54cc21c1b51760c5a3f828b69d3905"
+  },
+  "block_module": "model.layers.18"
+}

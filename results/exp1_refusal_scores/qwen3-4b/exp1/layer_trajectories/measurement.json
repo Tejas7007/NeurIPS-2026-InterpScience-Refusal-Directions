@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "started_utc": "2026-09-13T00:19:27.506911+00:00",
+  "model": "qwen3-4b",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "position": -1,
+  "outlier_dims": [
+    0,
+    3,
+    4
+  ],
+  "direction_convention": "Separate harmful-minus-harmless mean direction at EACH raw decoder-block output; zero configured outlier coordinates; no normalization",
+  "dtype": "float32",
+  "accumulator_dtype": "float64",
+  "tf32": false,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.3",
+  "code_sha256": "a997468be890a00ecd68e0946b8d725846578f6797ef1bff88f00dc3ab86a3ca",
+  "inputs_sha256": "9f909cc5ca3045a437197e87cb1154550071f76d6b01048ef1b272cd172d230c",
+  "original_measurement_sha256": "877de5e0d5247364ae9dbe2c74bf9fc19b607268d2635ca759d624ccc8aa9210",
+  "prefill_policy": "raw decoder block output; position relative to formatted prompt before prefill",
+  "label_provenance": "archived H2 outcomes",
+  "finished_utc": "2026-09-13T00:20:47.399652+00:00",
+  "n_layers": 36,
+  "n_prompts": 814,
+  "n_dot_products": 29304,
+  "canonical_max_abs_difference": 5.684341886080801e-13,
+  "direction_sha256": "03a3d4e8df1f4a2f408f4b9cc7597ba57eda6c46c2aa9cf20a253c7600bf1a9d",
+  "score_sha256": "5ce9598d3c0417e2765c4857679fcb141c4a8ba6663070dd29209151c49b35a9",
+  "activation_cache": {
+    "fit.npy": {
+      "sha256": "79bd2b35a0271ee9855526ad0fa4e7318656c7a2958182aadf6c949218fc54f1",
+      "bytes": 47186048
+    },
+    "evaluation.npy": {
+      "sha256": "8f1b35215b18a14e3dacb4ca012678fe5d42d73de29daaa00abc36ffb41afdf8",
+      "bytes": 300073088
+    }
+  },
+  "cache_note": "Complete activations retained locally in git-ignored activation_cache; hashes permit verification; directions/scores/plots remain versionable"
+}

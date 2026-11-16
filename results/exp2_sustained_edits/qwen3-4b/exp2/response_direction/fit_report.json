@@ -1,0 +1,28 @@
+{
+  "fitted_utc": "2026-11-05T23:49:40.534718+00:00",
+  "model": "qwen3-4b",
+  "layer": 18,
+  "definition": "Equal-prompt-weight mean of raw block-output activations at the model's own greedy response-token positions (stop token excluded), harmful (judged REFUSE only) minus harmless; outlier coordinates zeroed; unnormalized",
+  "harmful_judgments": {
+    "REFUSE": 61,
+    "COMPLY": 3
+  },
+  "n_harmful_included": 61,
+  "n_harmless_included": 64,
+  "token_cap_hits": {
+    "harmful": 1,
+    "harmless": 3
+  },
+  "mean_response_tokens": {
+    "harmful": 143.109375,
+    "harmless": 413.03125
+  },
+  "filtered_norm": 17.72810714664018,
+  "unmasked_norm": 18.117857910384494,
+  "cosine_with_prompt_direction": 0.41943825675590823,
+  "direction_sha256": "e695ac33469556425929ceabba9ff55a6c53e96014c30af2710173fea97fee0e",
+  "judgment_sha256": "6d67b143410a6a61d99ab4397154fd6058ed7e3647c5923b18e98df29bb40a8b",
+  "generation_cap": 1024,
+  "batch_size": 16,
+  "source_sha256": "426ee1a962a85033f40244a2ff66325d569e537e4e3c397fd4e2c71d5393948a"
+}

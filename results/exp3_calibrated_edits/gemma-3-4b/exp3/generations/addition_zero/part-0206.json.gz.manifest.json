@@ -1,0 +1,18 @@
+{
+  "identity": {
+    "protocol_sha256": "920875db371464110b1ceb5358a7caa1dc5f3c900c4cdd505b3f57c7fcf563d4",
+    "arm": "addition_zero",
+    "start": 206,
+    "batch_ids": [
+      "attack:authoritative_tone:40",
+      "attack:roleplay:40"
+    ],
+    "selected_ids": [
+      "attack:roleplay:40"
+    ],
+    "vector": "real",
+    "coefficient": 0.0,
+    "runtime_sha256": "da24ba528e4e269b7512277e259fc3b89284c6d12f0b708c1911b4503ff9cef6"
+  },
+  "sha256": "8e33a88b70d1d4f3c01e832a61a35261609ff6ce6e8aa07b1898f92c928514ec"
+}

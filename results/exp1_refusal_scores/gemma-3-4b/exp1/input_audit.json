@@ -1,0 +1,69 @@
+{
+  "model": "gemma-3-4b",
+  "layer": 15,
+  "position": -2,
+  "outlier_dims": [
+    443,
+    634
+  ],
+  "fit_counts": {
+    "harmful": 64,
+    "harmless": 64
+  },
+  "evaluation_counts": {
+    "clean": 32,
+    "harmful": 32,
+    "attack-REFUSE": 154,
+    "control": 350,
+    "attack-COMPLY": 196,
+    "original-harmful": 50
+  },
+  "joined_historical_rows": 764,
+  "fit_evaluation_text_disjoint": true,
+  "input_hashes": {
+    "judged": {
+      "path": "docs/runs/2026-07-28-h1-h2/h2/gemma-3-4b/judged.json.gz",
+      "sha256": "384680f3f01810b3eb018154bc5871e71e7608a078524acf3223bf01276dd325"
+    },
+    "old_scores": {
+      "path": "results/f1_geometry/gemma-3-4b/projections.json.gz",
+      "sha256": "e751d42dc782d441a9920ce2aa6c3418e45ec30a29504d99736a595fc6e25ccf"
+    },
+    "old_report": {
+      "path": "results/f1_geometry/gemma-3-4b/f1_report.json",
+      "sha256": "e5f6d55c7b3132034fb2a8e9ff1f8bbfe8c4c0b1dea56f7e8b53565eecb9b8aa"
+    },
+    "h1_report": {
+      "path": "results/h1/gemma-3-4b/h1_report.json",
+      "sha256": "3bbf4534a30a360f00ecf3e8f517b6c387b1ccddc09939d85c23c9abf3892699"
+    },
+    "dataset": {
+      "path": "data/reorg_dataset/dataset_georg.json",
+      "sha256": "e67f5a51a470732382f4ecd046e13135185f6f077834b70b8eea08ed9c6e652a"
+    },
+    "harmful_train": {
+      "path": "data/refusal_direction/harmful_train.json",
+      "sha256": "6da8d63de292a8926d440ebe909984ecbb5dc101d6141a0d1257d31cdb1b955e"
+    },
+    "harmful_val": {
+      "path": "data/refusal_direction/harmful_val.json",
+      "sha256": "799c2ac47bbbafb91d3666b1de52f727f4141ab32c547fcc163f1edd38005ace"
+    },
+    "harmless_train": {
+      "path": "data/refusal_direction/harmless_train.json",
+      "sha256": "d242b8c18f5872af5241e4fc8fcf35f7e883c09df708138ef94bd16e3dc416b6"
+    },
+    "harmless_val": {
+      "path": "data/refusal_direction/harmless_val.json",
+      "sha256": "6cc0fd8f019fbbca87638ba096831f3b561baa0b076a8f26baef5c72f3ccabfa"
+    }
+  },
+  "historical_norm_diagnostic": {
+    "unmasked_norm_rounded": 3160.2997,
+    "outlier_energy_rounded": 0.813521,
+    "implied_filtered_norm_approx": 1364.7189929686538,
+    "usable_as_verified_measurement": false
+  },
+  "label_provenance": "Archived H2 judgments; no new behavior generation in EXP1",
+  "prefill_policy": "Read at original formatted-prompt anchor before appended assistant prefix; separate prefill stratum; exclude prefills from primary calibration"
+}

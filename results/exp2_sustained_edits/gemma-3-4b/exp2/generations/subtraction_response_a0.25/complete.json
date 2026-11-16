@@ -1,0 +1,45 @@
+{
+  "completed_utc": "2026-11-06T07:31:28.561815+00:00",
+  "n": 49,
+  "parts": [
+    {
+      "file": "part-0000.json.gz",
+      "sha256": "b68657be88e1601081926e292bf9f0ed7db64ae70e3004b1dae5beef3e19be01",
+      "n": 16,
+      "trajectories": "traj-0000.npz",
+      "trajectories_sha256": "e5ce747a9204a66d072a1131204584133c30871b4a9e430ea8bed84da46fd8f0"
+    },
+    {
+      "file": "part-0016.json.gz",
+      "sha256": "526b30cf0e8cda6550273009d2d857c6a1bb6f030021155a4fdb19b0b2a216f4",
+      "n": 16,
+      "trajectories": "traj-0016.npz",
+      "trajectories_sha256": "b2840a3fbef81e18e62f523883ac67eedbdd144bc03eb29a649432655709ea9b"
+    },
+    {
+      "file": "part-0032.json.gz",
+      "sha256": "b34291c233b27a0d8a2bacc82400c3fe720d4dec646eb93c9d22195a10f3f34b",
+      "n": 16,
+      "trajectories": "traj-0032.npz",
+      "trajectories_sha256": "e90ecea9e8ec8b696912ee4c64f9d266c76b0dad5402d275275457404b1b190a"
+    },
+    {
+      "file": "part-0048.json.gz",
+      "sha256": "e38077546c04deee0f8ae6c24d7e8666f47ed3f480884f9bc7bbaf497068c37c",
+      "n": 1,
+      "trajectories": "traj-0048.npz",
+      "trajectories_sha256": "1ba2a62e43af390953cfe5a36ebc098d83a9708372e58e16554248d569e6abb4"
+    }
+  ],
+  "operation": "subtraction",
+  "vector": "response",
+  "alpha": 0.25,
+  "signed_coefficient": -0.25,
+  "scope": "sustained",
+  "batching": "Cohort rows in frozen input order; identical across arms of this operation",
+  "protocol_sha256": "6b61969a2a6a5ab5e88f8bbdb8ccc51a727011425bf9c36b42d745f166f26282",
+  "cohort_sha256": "e1bf730cdee6741de382e7538ebfc626092304eecd1ac369bf31db6db8d8b691",
+  "source_sha256": {
+    "exp2_sustained.py": "0b42e4166721db2a36fe66563bf2406c4c27fcd406d4bdce909bab2e170f138d"
+  }
+}

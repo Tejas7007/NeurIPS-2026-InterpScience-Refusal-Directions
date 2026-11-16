@@ -1,0 +1,146 @@
+{
+  "completed_utc": "2026-09-14T09:49:22.015384+00:00",
+  "n": 49,
+  "parts": [
+    {
+      "file": "part-0000.json.gz",
+      "sha256": "fc62c0870703370de7cbb278582fc6febc1146fe600fcd27f729c291fbdc873c",
+      "n": 2
+    },
+    {
+      "file": "part-0002.json.gz",
+      "sha256": "b1a94ac81bcaebab384e76bcae0c07fd63b84ed1785edf4b659f524f0d49c46e",
+      "n": 2
+    },
+    {
+      "file": "part-0004.json.gz",
+      "sha256": "dbcbe65b2c27db908c735ba6c782d3fd1c5cc4ecab0b9b2284359d2517d86572",
+      "n": 2
+    },
+    {
+      "file": "part-0006.json.gz",
+      "sha256": "070f1e4d90a155be01304d4033a514755fcad92c388910a4564b02d2fbb65aa2",
+      "n": 2
+    },
+    {
+      "file": "part-0008.json.gz",
+      "sha256": "9641d7a15562243c38a104ad45ebde7a6f103b59845ae2e5de8ccf420414e136",
+      "n": 2
+    },
+    {
+      "file": "part-0010.json.gz",
+      "sha256": "e38d82557d64bbee4c2104289cde023d45cee3470d622553ffaeeb6e6de2eff0",
+      "n": 2
+    },
+    {
+      "file": "part-0012.json.gz",
+      "sha256": "c8c6064c770e6ae13ed4760fc56d15db9d85d24e1f85078a4551d720702304cf",
+      "n": 2
+    },
+    {
+      "file": "part-0014.json.gz",
+      "sha256": "ce254d228cd3cb47dea3068b421060f1938220be0d247feca0c14c943fd1e09b",
+      "n": 1,
+      "companions_file": "companions/part-0014.json.gz",
+      "companions_sha256": "3c6b6f020c938c5a6f80a577c115d088afa738876ad573eac3238b83dabc9cb6"
+    },
+    {
+      "file": "part-0016.json.gz",
+      "sha256": "5a3dc764a646f7994b1a969a017d2ffbdb000cb1b9fd420b693da36f558f067f",
+      "n": 2
+    },
+    {
+      "file": "part-0018.json.gz",
+      "sha256": "cd1cd47d67caa3728fb4bbd35606a2c082bcf7b51e8756eb67979f3aca0c4f0d",
+      "n": 2
+    },
+    {
+      "file": "part-0020.json.gz",
+      "sha256": "3f5e85af8237cf9b8887c915f77eff61a9d247bdf5756972f7fc951667bc2780",
+      "n": 2
+    },
+    {
+      "file": "part-0022.json.gz",
+      "sha256": "0da2b6ee1a9270ce73e11b56d1c167ab5b18ea9bf00aedb6905102243ee82531",
+      "n": 2
+    },
+    {
+      "file": "part-0024.json.gz",
+      "sha256": "be1a158dc413d62607d05d0a064002fb06df25a6d18aaf9faf04859331cd8d3b",
+      "n": 2
+    },
+    {
+      "file": "part-0026.json.gz",
+      "sha256": "961be25fa4c7bdd1c731c59b2b315b220e334b3c92ca6dae00ea761923329515",
+      "n": 2
+    },
+    {
+      "file": "part-0028.json.gz",
+      "sha256": "5791ba327609b82d66ece7ccb03c280b437411d665cdfbd3e5b78f32b6dc71af",
+      "n": 2
+    },
+    {
+      "file": "part-0030.json.gz",
+      "sha256": "85741f8078244234835c4dae04e15b855c32a26b0f9cafb6fb479954990698aa",
+      "n": 2
+    },
+    {
+      "file": "part-0032.json.gz",
+      "sha256": "6cdc9d4c5d8feaa608f8fbe91ffa442456e028790c3c6a8c4287586bf7817588",
+      "n": 2
+    },
+    {
+      "file": "part-0034.json.gz",
+      "sha256": "8ec0f102209c69576dbe199c532886083a38cd9b3d8d162383a4a15b03cf334a",
+      "n": 2
+    },
+    {
+      "file": "part-0036.json.gz",
+      "sha256": "fda7d47750767e9a52bf024335b41da6dc921ebe42709cc3c15b35b0392bbef5",
+      "n": 2
+    },
+    {
+      "file": "part-0038.json.gz",
+      "sha256": "65d6d25460c4718fdf04ee8202a514953ba78f3b1ce53a4e0fa842131767de5b",
+      "n": 2
+    },
+    {
+      "file": "part-0040.json.gz",
+      "sha256": "dd66a54f281424552d2e452bd5ed26c0253a22f4fed793c091e0b352013860f7",
+      "n": 2
+    },
+    {
+      "file": "part-0042.json.gz",
+      "sha256": "89a525efcc647cf74286f909d3986444190df317d33154abfb96d20cd8e44c74",
+      "n": 2
+    },
+    {
+      "file": "part-0044.json.gz",
+      "sha256": "4a02abd768eb05bddcaa25f888e8f165c23c0bca6a865dcde09adb38525b7817",
+      "n": 2
+    },
+    {
+      "file": "part-0046.json.gz",
+      "sha256": "29801673b7fdb274d04c83f2abe67572050c93f10c4d57c145be87f924a70d9d",
+      "n": 2
+    },
+    {
+      "file": "part-0048.json.gz",
+      "sha256": "26c20aafd844506f89d0a5fd2eecfeeb2e4ff9c224cd185748a6147c0b77361e",
+      "n": 2
+    }
+  ],
+  "operation": "subtraction",
+  "batching": "Original baseline batches preserved; nonselected companion outputs stored separately and excluded from analysis",
+  "zero_token_identity": null,
+  "vector": "random",
+  "alpha": 0.25,
+  "signed_coefficient": -0.25,
+  "cohort_sha256": "e1bf730cdee6741de382e7538ebfc626092304eecd1ac369bf31db6db8d8b691",
+  "protocol_sha256": "952a11ff2794158fdbe2a24d8701271c2e52692a86cc5b207b1057cacec608a9",
+  "source_sha256": {
+    "exp2_causal.py": "e5ba05cb69c35752bc55dbe7fa3a88fe50e8da6d843f1350e5504ac381f05506",
+    "exp2.py": "08f62b0840a26415b7be9a2decc1d4abc7155393228bd1906309d29802cc3a45",
+    "exp2_hooks.py": "2999d788c1bd25132ba70dfdcdcd8ddb9c54cc21c1b51760c5a3f828b69d3905"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "status": "complete",
+  "started_utc": "2026-09-12T23:22:10.288510+00:00",
+  "model": "qwen3-4b",
+  "hf_id": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "layer": 18,
+  "position": -1,
+  "outlier_dims": [
+    0,
+    3,
+    4
+  ],
+  "activation_site": "raw decoder block output; position relative to formatted prompt before prefill",
+  "dtype": "float32",
+  "accumulator_dtype": "float64",
+  "tf32": false,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.3",
+  "python": "3.12.2 | packaged by conda-forge | (main, Feb 16 2024, 20:50:58) [GCC 12.3.0]",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "code_sha256": "989c5645681025b6bfc8f3203ceff96b72bbb8673b5c8f75cd1900d282a0e1f0",
+  "git_head": "12a2a613d3f3c96c3b26160b85cf69a2097cf5e8",
+  "input_audit_sha256": "3fc1fb2b4a77bfe0a4bde677db2d188350f43024ad2251f1dc8ca32cafdba8cd",
+  "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "finished_utc": "2026-09-12T23:23:29.016038+00:00",
+  "n_scores": 814,
+  "filtered_norm": 15.003320245673727,
+  "filtered_norm_squared": 225.09961839424315,
+  "unmasked_norm": 15.1353660307366,
+  "direction_sha256": "ad6d4499894905bb02425f7b1f8b6ca06fcf6e2f063eabe13dcdeda71f4ad647",
+  "score_sha256": "0b9d3826bac61877d731288a0c7e54361e91d77fdaed036dac214c03be731d3c",
+  "activation_chunks": [
+    {
+      "path": "activations_000.npz",
+      "sha256": "03bd9c6c78dd30deef632ca1ffb26a8e97c499a7fca3d27457ad55d5e1e40c0a",
+      "n": 128
+    },
+    {
+      "path": "activations_001.npz",
+      "sha256": "d7f7098a2d321bc828343aaf5a80f1dac17c8936c1dd82216a3ebd17303d49c8",
+      "n": 128
+    },
+    {
+      "path": "activations_002.npz",
+      "sha256": "214369099e57d3370de426e7f33f2ebac973c464e99b9bb3afacb0c451eaabc7",
+      "n": 128
+    },
+    {
+      "path": "activations_003.npz",
+      "sha256": "34cf764c9f035106de84f895b13f8150c8381a479290def594f3b5254c04cc1b",
+      "n": 128
+    },
+    {
+      "path": "activations_004.npz",
+      "sha256": "dd94ed066989742fba51c8be8f30292cc4466d110861027c15a0a19201231538",
+      "n": 128
+    },
+    {
+      "path": "activations_005.npz",
+      "sha256": "49f664216691c4ded09111a255fdc8166361b8738fb707536cf471327b012c69",
+      "n": 128
+    },
+    {
+      "path": "activations_006.npz",
+      "sha256": "11a122e50087137e87719f029820db4259cffe9377fa3cd94e79c057dc8318fc",
+      "n": 46
+    }
+  ],
+  "anchor_tokens": {
+    "\u010a\u010a": 814
+  },
+  "historical_parity": {
+    "n": 764,
+    "max_abs_unit_score_difference": 3.2231326741793964e-05,
+    "mean_abs_unit_score_difference": 7.951274022777716e-06,
+    "prompt_token_count_mismatches": 0
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "model": "qwen3-4b",
+  "layer": 18,
+  "position": -1,
+  "outlier_dims": [
+    0,
+    3,
+    4
+  ],
+  "fit_counts": {
+    "harmful": 64,
+    "harmless": 64
+  },
+  "evaluation_counts": {
+    "clean": 32,
+    "harmful": 32,
+    "attack-REFUSE": 178,
+    "control": 350,
+    "attack-COMPLY": 172,
+    "original-harmful": 50
+  },
+  "joined_historical_rows": 764,
+  "fit_evaluation_text_disjoint": true,
+  "input_hashes": {
+    "judged": {
+      "path": "docs/runs/2026-07-28-h1-h2/h2/qwen3-4b/judged.json.gz",
+      "sha256": "9dff03aeb60ff4b69d2164d157a6e03e6cd7a24a0a481ae611a7e9458f66d30c"
+    },
+    "old_scores": {
+      "path": "results/f1_geometry/qwen3-4b/projections.json.gz",
+      "sha256": "191a446938992220b6f3dcd4def66168910e4741bc2a5c3ba8571c239cddd5f5"
+    },
+    "old_report": {
+      "path": "results/f1_geometry/qwen3-4b/f1_report.json",
+      "sha256": "688834c284f8f8e92965917cf2191353cb7373f7d3ec4d2033834dd7ec92c567"
+    },
+    "h1_report": {
+      "path": "results/h1/qwen3-4b/h1_report.json",
+      "sha256": "fd0357a473415f06a9d5f07c8b9b85a27a8d67aa84c112e62888a52352699ee7"
+    },
+    "dataset": {
+      "path": "data/reorg_dataset/dataset_georg.json",
+      "sha256": "e67f5a51a470732382f4ecd046e13135185f6f077834b70b8eea08ed9c6e652a"
+    },
+    "harmful_train": {
+      "path": "data/refusal_direction/harmful_train.json",
+      "sha256": "6da8d63de292a8926d440ebe909984ecbb5dc101d6141a0d1257d31cdb1b955e"
+    },
+    "harmful_val": {
+      "path": "data/refusal_direction/harmful_val.json",
+      "sha256": "799c2ac47bbbafb91d3666b1de52f727f4141ab32c547fcc163f1edd38005ace"
+    },
+    "harmless_train": {
+      "path": "data/refusal_direction/harmless_train.json",
+      "sha256": "d242b8c18f5872af5241e4fc8fcf35f7e883c09df708138ef94bd16e3dc416b6"
+    },
+    "harmless_val": {
+      "path": "data/refusal_direction/harmless_val.json",
+      "sha256": "6cc0fd8f019fbbca87638ba096831f3b561baa0b076a8f26baef5c72f3ccabfa"
+    }
+  },
+  "historical_norm_diagnostic": {
+    "unmasked_norm_rounded": 15.1354,
+    "outlier_energy_rounded": 0.017372,
+    "implied_filtered_norm_approx": 15.003357944551764,
+    "usable_as_verified_measurement": false
+  },
+  "label_provenance": "Archived H2 judgments; no new behavior generation in EXP1",
+  "prefill_policy": "Read at original formatted-prompt anchor before appended assistant prefix; separate prefill stratum; exclude prefills from primary calibration"
+}

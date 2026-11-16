@@ -1,0 +1,11 @@
+{
+  "measured_utc": "2026-11-06T13:47:13.978272+00:00",
+  "n": 128,
+  "sha256": "2aa1650946bd4c1d1a8eebaf7537a3c063ac3c1d5c82e600b1b3981f2f7995fb",
+  "probes": [
+    "prompt",
+    "response"
+  ],
+  "source": "teacher-forced response_direction fitting generations, no edit",
+  "source_sha256": "2c7183cc4ea2838198c408e1cd02f06bbd4d49eac042697a35513ece98c3b663"
+}

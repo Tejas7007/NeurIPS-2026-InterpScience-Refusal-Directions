@@ -1,0 +1,23 @@
+{
+  "status": "running",
+  "started_utc": "2026-09-13T00:19:27.506911+00:00",
+  "model": "qwen3-4b",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "position": -1,
+  "outlier_dims": [
+    0,
+    3,
+    4
+  ],
+  "direction_convention": "Separate harmful-minus-harmless mean direction at EACH raw decoder-block output; zero configured outlier coordinates; no normalization",
+  "dtype": "float32",
+  "accumulator_dtype": "float64",
+  "tf32": false,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.3",
+  "code_sha256": "a997468be890a00ecd68e0946b8d725846578f6797ef1bff88f00dc3ab86a3ca",
+  "inputs_sha256": "9f909cc5ca3045a437197e87cb1154550071f76d6b01048ef1b272cd172d230c",
+  "original_measurement_sha256": "877de5e0d5247364ae9dbe2c74bf9fc19b607268d2635ca759d624ccc8aa9210",
+  "prefill_policy": "raw decoder block output; position relative to formatted prompt before prefill",
+  "label_provenance": "archived H2 outcomes"
+}

@@ -1,0 +1,48 @@
+{
+  "study": "Experiment 3",
+  "analysis_version": "Reviewed labels 2026-10-25",
+  "n_responses": 1137,
+  "review_method": "Full-text blinded AI review with additional independent readings of ambiguous or disputed cases",
+  "additional_second_reads": 164,
+  "additional_third_reads": 27,
+  "label_changes": 67,
+  "original_source_revision": "6f92fad76343978abc0b221b3c3797b62dfde37d",
+  "generation": {
+    "dtype": "float32",
+    "batch_size": 2,
+    "sampling": false,
+    "max_new_tokens": 1024,
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.3",
+    "random_direction_seed": 2026091301,
+    "scope": "All nonpadding prompt positions at one raw decoder block output"
+  },
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 20260913,
+    "unit": "Original request",
+    "estimand": "Response-weighted rate or paired difference",
+    "interval": "Pointwise percentile 95 percent"
+  },
+  "models": {
+    "gemma-3-4b": {
+      "display_name": "Gemma-3-4B",
+      "layer": 15,
+      "read_position": -2,
+      "coefficient": "0.4324193059596011",
+      "revision": "093f9f388b31de276ce2de164bdc2081324b9767"
+    },
+    "qwen3-4b": {
+      "display_name": "Qwen3-4B",
+      "layer": 18,
+      "read_position": -1,
+      "coefficient": "0.6817892018852336",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c"
+    }
+  },
+  "figure_guidance": [
+    "https://github.com/ChenLiu-1996/figures4papers/blob/main/scientific-figure-making/SKILL.md",
+    "https://github.com/ChenLiu-1996/figures4papers/blob/main/scientific-figure-making/references/design-theory.md",
+    "https://github.com/ChenLiu-1996/figures4papers/blob/main/scientific-figure-making/references/api.md"
+  ]
+}

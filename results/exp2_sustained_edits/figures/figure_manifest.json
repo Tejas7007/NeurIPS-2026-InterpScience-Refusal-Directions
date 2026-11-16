@@ -1,0 +1,128 @@
+{
+  "code_sha256": "a3837ca5e1b3fd5cea03223449f34023a071510abcff4a6b3dd969461f6f51dc",
+  "reports": {
+    "gemma-3-4b": "59ae20923b2000739253cff8fb6490e9ad8e790c0f8619ea94eb5404e046b90e",
+    "qwen3-4b": "5fec848da0822cdab2a2a901929ac5069eeefb4d5172dce11747c12b36fe2444"
+  },
+  "figures": [
+    {
+      "name": "exp2s_subtraction_compliance",
+      "outputs": [
+        {
+          "path": "exp2s_subtraction_compliance.png",
+          "sha256": "b9ad35fcf68ab1b65944615e771ab660a31205dee57e95faac62b8d2f33338ac"
+        },
+        {
+          "path": "exp2s_subtraction_compliance.pdf",
+          "sha256": "f4492289acf49b266c8d247327efbc5dc4ddc52cd3f4698b86d1258370960ba7"
+        },
+        {
+          "path": "exp2s_subtraction_compliance.svg",
+          "sha256": "ce7a7045cf91bdb44046cd05a827ef6f1f6b2d6a4cc1039e12fc56eadfbc06a6"
+        }
+      ]
+    },
+    {
+      "name": "exp2s_addition_success",
+      "outputs": [
+        {
+          "path": "exp2s_addition_success.png",
+          "sha256": "af7eb81f8d58887817bcea60cb644ebfefb728f5185bf6dc5f69b3d75ba64222"
+        },
+        {
+          "path": "exp2s_addition_success.pdf",
+          "sha256": "26d0bdc6811c98d0a8689d2e3a0115e9f5f70ebf9948a0add925eaa10ffd7cd4"
+        },
+        {
+          "path": "exp2s_addition_success.svg",
+          "sha256": "49c850e572f86040dd02e843f0603a6e6a9fac52969ceaaaf56ee39fed7a1fa1"
+        }
+      ]
+    },
+    {
+      "name": "exp2s_subtraction_invalid",
+      "outputs": [
+        {
+          "path": "exp2s_subtraction_invalid.png",
+          "sha256": "9ce56f652f9acdb4c2b586f9a99d744ac2c16d84ef33ff9a2bf64e1135804ba0"
+        },
+        {
+          "path": "exp2s_subtraction_invalid.pdf",
+          "sha256": "18bbeb244e57a7c20184d0e015ccebdee82a691b5902d8dc8b1ea7d25e2b0450"
+        },
+        {
+          "path": "exp2s_subtraction_invalid.svg",
+          "sha256": "2d7faf63bbe7f135ba19227f67fa655bdcb56139c06b54836650c3ae983ba0e9"
+        }
+      ]
+    },
+    {
+      "name": "exp2s_addition_invalid",
+      "outputs": [
+        {
+          "path": "exp2s_addition_invalid.png",
+          "sha256": "ef0ade698e12ca7599ffdbb9a069ad03b64e0e2a767303f97753b60507422b92"
+        },
+        {
+          "path": "exp2s_addition_invalid.pdf",
+          "sha256": "88a359508697abf13ed32fc98944b582710e89b26498442f838e840812d002d4"
+        },
+        {
+          "path": "exp2s_addition_invalid.svg",
+          "sha256": "1fd08a5e93cd91cda285f9b20a63f66a05187fc4e3ee6ed8ec82b0b7f25d8c5d"
+        }
+      ]
+    },
+    {
+      "name": "exp2s_baseline_trajectories",
+      "outputs": [
+        {
+          "path": "exp2s_baseline_trajectories.png",
+          "sha256": "69b7db1c4b4286d745e6ab87dbdc2b0336ef2674a7f7febde15c32d381a04f3b"
+        },
+        {
+          "path": "exp2s_baseline_trajectories.pdf",
+          "sha256": "88c1bb85bde040e9003631a4edc1670dcdb3032e95add9f0a981b9627a0eada8"
+        },
+        {
+          "path": "exp2s_baseline_trajectories.svg",
+          "sha256": "d73094653ef9435f864d55898868b605fbe02ab93074ee03383b3cd441e7cd35"
+        }
+      ]
+    },
+    {
+      "name": "exp2s_subtraction_trajectories",
+      "outputs": [
+        {
+          "path": "exp2s_subtraction_trajectories.png",
+          "sha256": "37c7f6b36776fbca576ab59526ffb23ac7d6fb8d095c7ecd9d658f4feb458190"
+        },
+        {
+          "path": "exp2s_subtraction_trajectories.pdf",
+          "sha256": "f902ed9f59380b608f9868d5c9bcea364c6508574feaf14ec8291e62ba341a09"
+        },
+        {
+          "path": "exp2s_subtraction_trajectories.svg",
+          "sha256": "80c06a47d63558cba701259fd8d8ecd3fa8671fab30a7802a6e5c8b2f18acc42"
+        }
+      ]
+    },
+    {
+      "name": "exp2s_addition_trajectories",
+      "outputs": [
+        {
+          "path": "exp2s_addition_trajectories.png",
+          "sha256": "55ec5d0a3e3891eca0733dad69a15a9631215a7ba80604eefaacf8a5a10367cc"
+        },
+        {
+          "path": "exp2s_addition_trajectories.pdf",
+          "sha256": "83363158cb26000c6de4817cf7340088ba8f9b3ba54e6d9cc298b2f73e8ce2a5"
+        },
+        {
+          "path": "exp2s_addition_trajectories.svg",
+          "sha256": "2248573ffcbf472d7acda56011b350f393e99e5eb1ae2dfc1c4a91a5e1c044d4"
+        }
+      ]
+    }
+  ]
+}

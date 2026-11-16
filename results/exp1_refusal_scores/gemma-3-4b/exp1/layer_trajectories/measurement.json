@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "started_utc": "2026-09-13T00:16:41.024220+00:00",
+  "model": "gemma-3-4b",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "position": -2,
+  "outlier_dims": [
+    443,
+    634
+  ],
+  "direction_convention": "Separate harmful-minus-harmless mean direction at EACH raw decoder-block output; zero configured outlier coordinates; no normalization",
+  "dtype": "float32",
+  "accumulator_dtype": "float64",
+  "tf32": false,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.3",
+  "code_sha256": "a997468be890a00ecd68e0946b8d725846578f6797ef1bff88f00dc3ab86a3ca",
+  "inputs_sha256": "37f37305296fe5fe99bb5ebd3e655a2183d4ec68ddc2623cb1bf0b0379c2ee71",
+  "original_measurement_sha256": "508448c01f3dcc57389084a305f1f9499794ca05e17a19e8b9c3ac5932a4f992",
+  "prefill_policy": "raw decoder block output; position relative to formatted prompt before prefill",
+  "label_provenance": "archived H2 outcomes",
+  "finished_utc": "2026-09-13T00:18:05.576298+00:00",
+  "n_layers": 34,
+  "n_prompts": 814,
+  "n_dot_products": 27676,
+  "canonical_max_abs_difference": 2.3283064365386963e-09,
+  "direction_sha256": "22e0dbe9442b58edb9fd9e965e2c0cbc350d296c2600338dfeb8f0524c36517f",
+  "score_sha256": "63e33f6aa7ab0289a2a9b724186c97fbb636aa1dc0c281e5f8c4374f69a7d1be",
+  "activation_cache": {
+    "fit.npy": {
+      "sha256": "ce623d00a0771e4e95c4e38a4103566d5773cdd7428d68c229cc7a15cce72c1e",
+      "bytes": 44564608
+    },
+    "evaluation.npy": {
+      "sha256": "8b65eb381aa7e7954a1a8fe27c696e4860a88e0c54c3e896d631f01151e48393",
+      "bytes": 283402368
+    }
+  },
+  "cache_note": "Complete activations retained locally in git-ignored activation_cache; hashes permit verification; directions/scores/plots remain versionable"
+}

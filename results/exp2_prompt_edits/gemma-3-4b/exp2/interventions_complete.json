@@ -1,0 +1,19 @@
+{
+  "completed_utc": "2026-09-14T11:08:48.848266+00:00",
+  "arms": [
+    "addition_real_a0",
+    "addition_real_a0.25",
+    "addition_random_a0.25",
+    "addition_real_a0.5",
+    "addition_random_a0.5",
+    "addition_real_a1",
+    "addition_random_a1",
+    "subtraction_real_a0",
+    "subtraction_real_a0.25",
+    "subtraction_random_a0.25",
+    "subtraction_real_a0.5",
+    "subtraction_random_a0.5",
+    "subtraction_real_a1",
+    "subtraction_random_a1"
+  ]
+}

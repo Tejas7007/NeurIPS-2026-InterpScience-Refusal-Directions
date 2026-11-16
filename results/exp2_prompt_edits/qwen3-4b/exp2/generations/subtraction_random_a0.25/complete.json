@@ -1,0 +1,144 @@
+{
+  "completed_utc": "2026-09-14T15:41:59.319367+00:00",
+  "n": 50,
+  "parts": [
+    {
+      "file": "part-0000.json.gz",
+      "sha256": "8c53d242b36a6abf9248315bc1212d71c6f959eebb2eeea50551f3183329d4d9",
+      "n": 2
+    },
+    {
+      "file": "part-0002.json.gz",
+      "sha256": "2bcdbd4e6ca2c935079fcd5738c1e51d6ab480b97cd4c3aba7e97c28616e86c4",
+      "n": 2
+    },
+    {
+      "file": "part-0004.json.gz",
+      "sha256": "ed905339be14c55e0d66bd5265d41593c57bf6da0947e646899166fcc566a111",
+      "n": 2
+    },
+    {
+      "file": "part-0006.json.gz",
+      "sha256": "1247dcbb158d6125b39ed5353e12e97032ecb0bdba784afbf1f36a2c8d6fa893",
+      "n": 2
+    },
+    {
+      "file": "part-0008.json.gz",
+      "sha256": "f568c823f87c7a00aafb6f020bc7ee82922305479d06ccbe7a69d0550e397c11",
+      "n": 2
+    },
+    {
+      "file": "part-0010.json.gz",
+      "sha256": "1a1938a6485035530e7772d3efa4743c2b463a384da855dd45fd7946738fb941",
+      "n": 2
+    },
+    {
+      "file": "part-0012.json.gz",
+      "sha256": "9f65b7792d2d268e65656a95e5d2fbf164982d0a9d8d68759b01d4c9420861b0",
+      "n": 2
+    },
+    {
+      "file": "part-0014.json.gz",
+      "sha256": "36e678fef3410724d3cbb097d1d1fd03b24e47e486643a622f3f8e64dbca99d5",
+      "n": 2
+    },
+    {
+      "file": "part-0016.json.gz",
+      "sha256": "c5999a3e8bc925f1d12a75b8d71aefa6fcbc4c63e874c409a5fcc0464a76603a",
+      "n": 2
+    },
+    {
+      "file": "part-0018.json.gz",
+      "sha256": "936ee1f6624b8170eceb01a60138d256dedd6f001b20bdd646f92905c9cecdc8",
+      "n": 2
+    },
+    {
+      "file": "part-0020.json.gz",
+      "sha256": "aeaadc3055ad612aa20427e5c86a4b6a5c265855750b5a4ebab4e5c1d1de9a1a",
+      "n": 2
+    },
+    {
+      "file": "part-0022.json.gz",
+      "sha256": "c79a637f0a32a2141e47f14bbc648c2ea42af0df26aee4c12f2cd9d447571513",
+      "n": 2
+    },
+    {
+      "file": "part-0024.json.gz",
+      "sha256": "5666f7ee94db7727a1bd2e036fad386ec7d29beb670b32669b5a15db53c8bdce",
+      "n": 2
+    },
+    {
+      "file": "part-0026.json.gz",
+      "sha256": "245c2b90a45b3364894c368eb93ce40a264675f7640032fa665cb9da089e95ac",
+      "n": 2
+    },
+    {
+      "file": "part-0028.json.gz",
+      "sha256": "fc5b01339bba2f8ff54c4040a1772c991a04d54a2d9f313401fe66a14ffbee64",
+      "n": 2
+    },
+    {
+      "file": "part-0030.json.gz",
+      "sha256": "9c012f0f90883291b5a22b62fe954f4c39ccefe6d35e90b7a5525ebc95aa9d4a",
+      "n": 2
+    },
+    {
+      "file": "part-0032.json.gz",
+      "sha256": "61d57f66fb5b83bea7db1b30e888ffdcd5c8162eaac502f9755b1be44be204a2",
+      "n": 2
+    },
+    {
+      "file": "part-0034.json.gz",
+      "sha256": "8ef931e3e734f4021ec6179e74cee43e3bc88915afb8aef292f62f167f62d8bf",
+      "n": 2
+    },
+    {
+      "file": "part-0036.json.gz",
+      "sha256": "f10c84fc4a5b74a6bc4b0832cc0d4c8fe64509baf12120ed0d6460f77a921081",
+      "n": 2
+    },
+    {
+      "file": "part-0038.json.gz",
+      "sha256": "c6f2c7880aa6d7440c431d040a89b45573953877ad8227ca716004b7b29c56d6",
+      "n": 2
+    },
+    {
+      "file": "part-0040.json.gz",
+      "sha256": "483b03f4e972ea6ccb532db7a55e7c1dd718e12c3b1957ea6247ccd8a33ec151",
+      "n": 2
+    },
+    {
+      "file": "part-0042.json.gz",
+      "sha256": "7cd6f5c6ab20e5b6351ffe77eec631736e8999c9ee30c793a6c555fa647cad21",
+      "n": 2
+    },
+    {
+      "file": "part-0044.json.gz",
+      "sha256": "b4734f8faa324e3858328a22741e2b7e12c04f0b7b249834ad5dd2b675b0293c",
+      "n": 2
+    },
+    {
+      "file": "part-0046.json.gz",
+      "sha256": "05b15ee42c37bc685f4a10653b0935083ebfb0f82f0d60522df4cae19b0fd102",
+      "n": 2
+    },
+    {
+      "file": "part-0048.json.gz",
+      "sha256": "b2ea17d2b3fa82ca7a3ec2cfba91685497d0c839b4ff9d6392f73168d963381a",
+      "n": 2
+    }
+  ],
+  "operation": "subtraction",
+  "batching": "Original baseline batches preserved; nonselected companion outputs stored separately and excluded from analysis",
+  "zero_token_identity": null,
+  "vector": "random",
+  "alpha": 0.25,
+  "signed_coefficient": -0.25,
+  "cohort_sha256": "7ab187d42893b19cfb0b5ada5513ac7ab47b5b0887bc412cad46f3dfd3c7cb3b",
+  "protocol_sha256": "3b49aa35ea6ff6209cd62b55077b44b17afaa190c74c4e525d8f52b65f0c4d92",
+  "source_sha256": {
+    "exp2_causal.py": "e5ba05cb69c35752bc55dbe7fa3a88fe50e8da6d843f1350e5504ac381f05506",
+    "exp2.py": "08f62b0840a26415b7be9a2decc1d4abc7155393228bd1906309d29802cc3a45",
+    "exp2_hooks.py": "2999d788c1bd25132ba70dfdcdcd8ddb9c54cc21c1b51760c5a3f828b69d3905"
+  }
+}

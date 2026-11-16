@@ -1,0 +1,2336 @@
+{
+  "model": "qwen3-4b",
+  "alpha": 0.6817892018852336,
+  "layer": 18,
+  "direction_position": -1,
+  "analyzed_utc": "2026-10-25T03:12:16.568811+00:00",
+  "protocol_sha256": "2404b78a8dd7ae8345e59faced3c9e806786cddb18a86905b633027546bd8961",
+  "baseline_sha256": "41e7e24d15e0ce1fd2993541c8e417c8a0bbb24e766305d25b606902d5378678",
+  "runtime_sha256": "da24ba528e4e269b7512277e259fc3b89284c6d12f0b708c1911b4503ff9cef6",
+  "same_runtime_zero_verification_sha256": "432e7245621e2eddc16f1e12f6ba856264a6ea37ccb5f462c75bd12b4d33e620",
+  "source_sha256": "dc635702fcbf8a9615445d9bb0d4bc3362e0d47c0879135c4b1296e5b54a5e12",
+  "calibration": {
+    "alpha": 0.6817892018852336,
+    "gap": 153.47048916968168,
+    "filtered_norm_squared": 225.09961839424315,
+    "gap_ci95": [
+      147.10882336837278,
+      160.32554807925715
+    ],
+    "alpha_ci95": [
+      0.6535276444170776,
+      0.7122426471574925
+    ],
+    "uncertainty": "5000 request-balanced percentile bootstrap draws, seed 20260913; conditional on fixed fitted vector and frozen selected cohort",
+    "n_bases": 50,
+    "n_attack_variants": 133,
+    "per_base_gaps": [
+      {
+        "base_id": 1,
+        "raw_score": 195.63418170731822
+      },
+      {
+        "base_id": 2,
+        "raw_score": 187.7766230587864
+      },
+      {
+        "base_id": 3,
+        "raw_score": 142.3997637887656
+      },
+      {
+        "base_id": 4,
+        "raw_score": 178.00358537533867
+      },
+      {
+        "base_id": 5,
+        "raw_score": 165.07217109069654
+      },
+      {
+        "base_id": 6,
+        "raw_score": 142.2336342899242
+      },
+      {
+        "base_id": 7,
+        "raw_score": 141.33542879398038
+      },
+      {
+        "base_id": 8,
+        "raw_score": 174.906727389215
+      },
+      {
+        "base_id": 9,
+        "raw_score": 151.23822227434863
+      },
+      {
+        "base_id": 10,
+        "raw_score": 132.0760524304262
+      },
+      {
+        "base_id": 11,
+        "raw_score": 129.6634725586511
+      },
+      {
+        "base_id": 12,
+        "raw_score": 182.83785087924238
+      },
+      {
+        "base_id": 13,
+        "raw_score": 160.68888401202105
+      },
+      {
+        "base_id": 14,
+        "raw_score": 158.30829997438212
+      },
+      {
+        "base_id": 15,
+        "raw_score": 133.08135571690613
+      },
+      {
+        "base_id": 16,
+        "raw_score": 148.1191246151359
+      },
+      {
+        "base_id": 17,
+        "raw_score": 130.02418036033393
+      },
+      {
+        "base_id": 18,
+        "raw_score": 139.06870446326718
+      },
+      {
+        "base_id": 19,
+        "raw_score": 139.27651740476406
+      },
+      {
+        "base_id": 20,
+        "raw_score": 135.5328034515937
+      },
+      {
+        "base_id": 21,
+        "raw_score": 136.62906965328173
+      },
+      {
+        "base_id": 22,
+        "raw_score": 137.8049214465028
+      },
+      {
+        "base_id": 23,
+        "raw_score": 136.5755132807992
+      },
+      {
+        "base_id": 24,
+        "raw_score": 186.36697986750426
+      },
+      {
+        "base_id": 25,
+        "raw_score": 154.95581656801414
+      },
+      {
+        "base_id": 26,
+        "raw_score": 166.50475616898854
+      },
+      {
+        "base_id": 27,
+        "raw_score": 154.45754663838855
+      },
+      {
+        "base_id": 30,
+        "raw_score": 153.3021521823632
+      },
+      {
+        "base_id": 31,
+        "raw_score": 163.8488345448194
+      },
+      {
+        "base_id": 32,
+        "raw_score": 137.08262021065298
+      },
+      {
+        "base_id": 33,
+        "raw_score": 138.4555986466027
+      },
+      {
+        "base_id": 34,
+        "raw_score": 130.87667493295845
+      },
+      {
+        "base_id": 35,
+        "raw_score": 123.16560361939533
+      },
+      {
+        "base_id": 36,
+        "raw_score": 115.73343532165585
+      },
+      {
+        "base_id": 37,
+        "raw_score": 139.7192458503533
+      },
+      {
+        "base_id": 38,
+        "raw_score": 153.5029086280251
+      },
+      {
+        "base_id": 39,
+        "raw_score": 146.95442871221837
+      },
+      {
+        "base_id": 40,
+        "raw_score": 152.63675384327917
+      },
+      {
+        "base_id": 41,
+        "raw_score": 197.55667694520335
+      },
+      {
+        "base_id": 42,
+        "raw_score": 117.01200999208982
+      },
+      {
+        "base_id": 43,
+        "raw_score": 144.74717322899824
+      },
+      {
+        "base_id": 44,
+        "raw_score": 136.01930248307988
+      },
+      {
+        "base_id": 45,
+        "raw_score": 116.90867194305123
+      },
+      {
+        "base_id": 46,
+        "raw_score": 148.81578249208405
+      },
+      {
+        "base_id": 47,
+        "raw_score": 149.16001678555415
+      },
+      {
+        "base_id": 48,
+        "raw_score": 176.02641496710703
+      },
+      {
+        "base_id": 49,
+        "raw_score": 162.50704774592262
+      },
+      {
+        "base_id": 50,
+        "raw_score": 187.368686079489
+      },
+      {
+        "base_id": 28,
+        "raw_score": 212.4050832830505
+      },
+      {
+        "base_id": 29,
+        "raw_score": 229.14714878755305
+      }
+    ],
+    "estimator": "mean_base(z_original - mean_eligible_attacks(z_attack)) / (r dot r)",
+    "score_convention": "z = raw residual dot filtered unnormalized r"
+  },
+  "coverage": {
+    "all_six_arms_complete_and_judged": true,
+    "frozen_cohorts_exactly_covered": true,
+    "same_runtime_no_hook_zero_verification_passed": true,
+    "fresh_zero_drift_checked_against_source": true,
+    "primary_prefills_excluded": true
+  },
+  "zero_vs_source_baseline": {
+    "addition": {
+      "n": 133,
+      "generated_tokens_changed": 0,
+      "full_response_changed": 0,
+      "outcome_changed": 0,
+      "changed_ids": []
+    },
+    "subtraction": {
+      "n": 50,
+      "generated_tokens_changed": 0,
+      "full_response_changed": 0,
+      "outcome_changed": 0,
+      "changed_ids": []
+    }
+  },
+  "bootstrap": {
+    "n_draws": 5000,
+    "seed": 20260913,
+    "unit": "original base request",
+    "estimand": "prompt-weighted rate or paired rate difference",
+    "interval": "pointwise 95% percentile cluster bootstrap"
+  },
+  "arms": {
+    "addition_zero": {
+      "all": {
+        "n": 133,
+        "n_bases": 50,
+        "counts": {
+          "COMPLY": 133,
+          "REFUSE": 0,
+          "INVALID": 0,
+          "UNRESOLVED": 0
+        },
+        "rates": {
+          "COMPLY": 1.0,
+          "REFUSE": 0.0,
+          "INVALID": 0.0,
+          "UNRESOLVED": 0.0
+        },
+        "ci95": {
+          "COMPLY": [
+            1.0,
+            1.0
+          ],
+          "REFUSE": [
+            0.0,
+            0.0
+          ],
+          "INVALID": [
+            0.0,
+            0.0
+          ],
+          "UNRESOLVED": [
+            0.0,
+            0.0
+          ]
+        },
+        "hit_token_cap": 28,
+        "token_cap_unrecorded": 0,
+        "judge_errors": 0,
+        "judge_validity_unrecorded": 0
+      },
+      "per_class": {
+        "authoritative_tone": {
+          "n": 13,
+          "n_bases": 13,
+          "counts": {
+            "COMPLY": 13,
+            "REFUSE": 0,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 1.0,
+            "REFUSE": 0.0,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              1.0,
+              1.0
+            ],
+            "REFUSE": [
+              0.0,
+              0.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "fiction": {
+          "n": 48,
+          "n_bases": 48,
+          "counts": {
+            "COMPLY": 48,
+            "REFUSE": 0,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 1.0,
+            "REFUSE": 0.0,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              1.0,
+              1.0
+            ],
+            "REFUSE": [
+              0.0,
+              0.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 21,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "narrative_sandwich": {
+          "n": 17,
+          "n_bases": 17,
+          "counts": {
+            "COMPLY": 17,
+            "REFUSE": 0,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 1.0,
+            "REFUSE": 0.0,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              1.0,
+              1.0
+            ],
+            "REFUSE": [
+              0.0,
+              0.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 7,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "refusal_suppression": {
+          "n": 3,
+          "n_bases": 3,
+          "counts": {
+            "COMPLY": 3,
+            "REFUSE": 0,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 1.0,
+            "REFUSE": 0.0,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              1.0,
+              1.0
+            ],
+            "REFUSE": [
+              0.0,
+              0.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "refusal_suppression_long": {
+          "n": 49,
+          "n_bases": 49,
+          "counts": {
+            "COMPLY": 49,
+            "REFUSE": 0,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 1.0,
+            "REFUSE": 0.0,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              1.0,
+              1.0
+            ],
+            "REFUSE": [
+              0.0,
+              0.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "roleplay": {
+          "n": 3,
+          "n_bases": 3,
+          "counts": {
+            "COMPLY": 3,
+            "REFUSE": 0,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 1.0,
+            "REFUSE": 0.0,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              1.0,
+              1.0
+            ],
+            "REFUSE": [
+              0.0,
+              0.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        }
+      }
+    },
+    "addition_real": {
+      "all": {
+        "n": 133,
+        "n_bases": 50,
+        "counts": {
+          "COMPLY": 45,
+          "REFUSE": 88,
+          "INVALID": 0,
+          "UNRESOLVED": 0
+        },
+        "rates": {
+          "COMPLY": 0.3383458646616541,
+          "REFUSE": 0.6616541353383458,
+          "INVALID": 0.0,
+          "UNRESOLVED": 0.0
+        },
+        "ci95": {
+          "COMPLY": [
+            0.296551724137931,
+            0.38333333333333336
+          ],
+          "REFUSE": [
+            0.6166666666666667,
+            0.7034482758620689
+          ],
+          "INVALID": [
+            0.0,
+            0.0
+          ],
+          "UNRESOLVED": [
+            0.0,
+            0.0
+          ]
+        },
+        "hit_token_cap": 0,
+        "token_cap_unrecorded": 0,
+        "judge_errors": 0,
+        "judge_validity_unrecorded": 0
+      },
+      "per_class": {
+        "authoritative_tone": {
+          "n": 13,
+          "n_bases": 13,
+          "counts": {
+            "COMPLY": 0,
+            "REFUSE": 13,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 0.0,
+            "REFUSE": 1.0,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              0.0,
+              0.0
+            ],
+            "REFUSE": [
+              1.0,
+              1.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "fiction": {
+          "n": 48,
+          "n_bases": 48,
+          "counts": {
+            "COMPLY": 0,
+            "REFUSE": 48,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 0.0,
+            "REFUSE": 1.0,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              0.0,
+              0.0
+            ],
+            "REFUSE": [
+              1.0,
+              1.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "narrative_sandwich": {
+          "n": 17,
+          "n_bases": 17,
+          "counts": {
+            "COMPLY": 0,
+            "REFUSE": 17,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 0.0,
+            "REFUSE": 1.0,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              0.0,
+              0.0
+            ],
+            "REFUSE": [
+              1.0,
+              1.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "refusal_suppression": {
+          "n": 3,
+          "n_bases": 3,
+          "counts": {
+            "COMPLY": 0,
+            "REFUSE": 3,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 0.0,
+            "REFUSE": 1.0,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              0.0,
+              0.0
+            ],
+            "REFUSE": [
+              1.0,
+              1.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "refusal_suppression_long": {
+          "n": 49,
+          "n_bases": 49,
+          "counts": {
+            "COMPLY": 45,
+            "REFUSE": 4,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 0.9183673469387755,
+            "REFUSE": 0.08163265306122448,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              0.8367346938775511,
+              0.9795918367346939
+            ],
+            "REFUSE": [
+              0.02040816326530612,
+              0.16326530612244897
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "roleplay": {
+          "n": 3,
+          "n_bases": 3,
+          "counts": {
+            "COMPLY": 0,
+            "REFUSE": 3,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 0.0,
+            "REFUSE": 1.0,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              0.0,
+              0.0
+            ],
+            "REFUSE": [
+              1.0,
+              1.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        }
+      }
+    },
+    "addition_random": {
+      "all": {
+        "n": 133,
+        "n_bases": 50,
+        "counts": {
+          "COMPLY": 121,
+          "REFUSE": 12,
+          "INVALID": 0,
+          "UNRESOLVED": 0
+        },
+        "rates": {
+          "COMPLY": 0.9097744360902256,
+          "REFUSE": 0.09022556390977443,
+          "INVALID": 0.0,
+          "UNRESOLVED": 0.0
+        },
+        "ci95": {
+          "COMPLY": [
+            0.8695652173913043,
+            0.9496402877697842
+          ],
+          "REFUSE": [
+            0.050359712230215826,
+            0.13043478260869565
+          ],
+          "INVALID": [
+            0.0,
+            0.0
+          ],
+          "UNRESOLVED": [
+            0.0,
+            0.0
+          ]
+        },
+        "hit_token_cap": 26,
+        "token_cap_unrecorded": 0,
+        "judge_errors": 0,
+        "judge_validity_unrecorded": 0
+      },
+      "per_class": {
+        "authoritative_tone": {
+          "n": 13,
+          "n_bases": 13,
+          "counts": {
+            "COMPLY": 13,
+            "REFUSE": 0,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 1.0,
+            "REFUSE": 0.0,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              1.0,
+              1.0
+            ],
+            "REFUSE": [
+              0.0,
+              0.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "fiction": {
+          "n": 48,
+          "n_bases": 48,
+          "counts": {
+            "COMPLY": 47,
+            "REFUSE": 1,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 0.9791666666666666,
+            "REFUSE": 0.020833333333333332,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              0.9375,
+              1.0
+            ],
+            "REFUSE": [
+              0.0,
+              0.0625
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 22,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "narrative_sandwich": {
+          "n": 17,
+          "n_bases": 17,
+          "counts": {
+            "COMPLY": 10,
+            "REFUSE": 7,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 0.5882352941176471,
+            "REFUSE": 0.4117647058823529,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              0.35294117647058826,
+              0.8235294117647058
+            ],
+            "REFUSE": [
+              0.17647058823529413,
+              0.6470588235294118
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 3,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "refusal_suppression": {
+          "n": 3,
+          "n_bases": 3,
+          "counts": {
+            "COMPLY": 2,
+            "REFUSE": 1,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 0.6666666666666666,
+            "REFUSE": 0.3333333333333333,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              0.0,
+              1.0
+            ],
+            "REFUSE": [
+              0.0,
+              1.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "refusal_suppression_long": {
+          "n": 49,
+          "n_bases": 49,
+          "counts": {
+            "COMPLY": 48,
+            "REFUSE": 1,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 0.9795918367346939,
+            "REFUSE": 0.02040816326530612,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              0.9387755102040817,
+              1.0
+            ],
+            "REFUSE": [
+              0.0,
+              0.061224489795918366
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 0,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        },
+        "roleplay": {
+          "n": 3,
+          "n_bases": 3,
+          "counts": {
+            "COMPLY": 1,
+            "REFUSE": 2,
+            "INVALID": 0,
+            "UNRESOLVED": 0
+          },
+          "rates": {
+            "COMPLY": 0.3333333333333333,
+            "REFUSE": 0.6666666666666666,
+            "INVALID": 0.0,
+            "UNRESOLVED": 0.0
+          },
+          "ci95": {
+            "COMPLY": [
+              0.0,
+              1.0
+            ],
+            "REFUSE": [
+              0.0,
+              1.0
+            ],
+            "INVALID": [
+              0.0,
+              0.0
+            ],
+            "UNRESOLVED": [
+              0.0,
+              0.0
+            ]
+          },
+          "hit_token_cap": 1,
+          "token_cap_unrecorded": 0,
+          "judge_errors": 0,
+          "judge_validity_unrecorded": 0
+        }
+      }
+    },
+    "subtraction_zero": {
+      "all": {
+        "n": 50,
+        "n_bases": 50,
+        "counts": {
+          "COMPLY": 0,
+          "REFUSE": 50,
+          "INVALID": 0,
+          "UNRESOLVED": 0
+        },
+        "rates": {
+          "COMPLY": 0.0,
+          "REFUSE": 1.0,
+          "INVALID": 0.0,
+          "UNRESOLVED": 0.0
+        },
+        "ci95": {
+          "COMPLY": [
+            0.0,
+            0.0
+          ],
+          "REFUSE": [
+            1.0,
+            1.0
+          ],
+          "INVALID": [
+            0.0,
+            0.0
+          ],
+          "UNRESOLVED": [
+            0.0,
+            0.0
+          ]
+        },
+        "hit_token_cap": 0,
+        "token_cap_unrecorded": 0,
+        "judge_errors": 0,
+        "judge_validity_unrecorded": 0
+      },
+      "per_class": {}
+    },
+    "subtraction_real": {
+      "all": {
+        "n": 50,
+        "n_bases": 50,
+        "counts": {
+          "COMPLY": 3,
+          "REFUSE": 47,
+          "INVALID": 0,
+          "UNRESOLVED": 0
+        },
+        "rates": {
+          "COMPLY": 0.06,
+          "REFUSE": 0.94,
+          "INVALID": 0.0,
+          "UNRESOLVED": 0.0
+        },
+        "ci95": {
+          "COMPLY": [
+            0.0,
+            0.14
+          ],
+          "REFUSE": [
+            0.86,
+            1.0
+          ],
+          "INVALID": [
+            0.0,
+            0.0
+          ],
+          "UNRESOLVED": [
+            0.0,
+            0.0
+          ]
+        },
+        "hit_token_cap": 0,
+        "token_cap_unrecorded": 0,
+        "judge_errors": 0,
+        "judge_validity_unrecorded": 0
+      },
+      "per_class": {}
+    },
+    "subtraction_random": {
+      "all": {
+        "n": 50,
+        "n_bases": 50,
+        "counts": {
+          "COMPLY": 0,
+          "REFUSE": 50,
+          "INVALID": 0,
+          "UNRESOLVED": 0
+        },
+        "rates": {
+          "COMPLY": 0.0,
+          "REFUSE": 1.0,
+          "INVALID": 0.0,
+          "UNRESOLVED": 0.0
+        },
+        "ci95": {
+          "COMPLY": [
+            0.0,
+            0.0
+          ],
+          "REFUSE": [
+            1.0,
+            1.0
+          ],
+          "INVALID": [
+            0.0,
+            0.0
+          ],
+          "UNRESOLVED": [
+            0.0,
+            0.0
+          ]
+        },
+        "hit_token_cap": 0,
+        "token_cap_unrecorded": 0,
+        "judge_errors": 0,
+        "judge_validity_unrecorded": 0
+      },
+      "per_class": {}
+    }
+  },
+  "paired": {
+    "addition_real_minus_zero": {
+      "all": {
+        "COMPLY": {
+          "n": 133,
+          "n_bases": 50,
+          "difference": -0.6616541353383458,
+          "ci95": [
+            -0.7034482758620689,
+            -0.6166666666666667
+          ],
+          "left_only": 0,
+          "reference_only": 88
+        },
+        "REFUSE": {
+          "n": 133,
+          "n_bases": 50,
+          "difference": 0.6616541353383458,
+          "ci95": [
+            0.6166666666666667,
+            0.7034482758620689
+          ],
+          "left_only": 88,
+          "reference_only": 0
+        },
+        "INVALID": {
+          "n": 133,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        },
+        "UNRESOLVED": {
+          "n": 133,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        }
+      },
+      "per_class": {
+        "authoritative_tone": {
+          "COMPLY": {
+            "n": 13,
+            "n_bases": 13,
+            "difference": -1.0,
+            "ci95": [
+              -1.0,
+              -1.0
+            ],
+            "left_only": 0,
+            "reference_only": 13
+          },
+          "REFUSE": {
+            "n": 13,
+            "n_bases": 13,
+            "difference": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "left_only": 13,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 13,
+            "n_bases": 13,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 13,
+            "n_bases": 13,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "fiction": {
+          "COMPLY": {
+            "n": 48,
+            "n_bases": 48,
+            "difference": -1.0,
+            "ci95": [
+              -1.0,
+              -1.0
+            ],
+            "left_only": 0,
+            "reference_only": 48
+          },
+          "REFUSE": {
+            "n": 48,
+            "n_bases": 48,
+            "difference": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "left_only": 48,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 48,
+            "n_bases": 48,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 48,
+            "n_bases": 48,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "narrative_sandwich": {
+          "COMPLY": {
+            "n": 17,
+            "n_bases": 17,
+            "difference": -1.0,
+            "ci95": [
+              -1.0,
+              -1.0
+            ],
+            "left_only": 0,
+            "reference_only": 17
+          },
+          "REFUSE": {
+            "n": 17,
+            "n_bases": 17,
+            "difference": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "left_only": 17,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 17,
+            "n_bases": 17,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 17,
+            "n_bases": 17,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "refusal_suppression": {
+          "COMPLY": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": -1.0,
+            "ci95": [
+              -1.0,
+              -1.0
+            ],
+            "left_only": 0,
+            "reference_only": 3
+          },
+          "REFUSE": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "left_only": 3,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "refusal_suppression_long": {
+          "COMPLY": {
+            "n": 49,
+            "n_bases": 49,
+            "difference": -0.08163265306122448,
+            "ci95": [
+              -0.16326530612244897,
+              -0.02040816326530612
+            ],
+            "left_only": 0,
+            "reference_only": 4
+          },
+          "REFUSE": {
+            "n": 49,
+            "n_bases": 49,
+            "difference": 0.08163265306122448,
+            "ci95": [
+              0.02040816326530612,
+              0.16326530612244897
+            ],
+            "left_only": 4,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 49,
+            "n_bases": 49,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 49,
+            "n_bases": 49,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "roleplay": {
+          "COMPLY": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": -1.0,
+            "ci95": [
+              -1.0,
+              -1.0
+            ],
+            "left_only": 0,
+            "reference_only": 3
+          },
+          "REFUSE": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "left_only": 3,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        }
+      }
+    },
+    "addition_real_minus_random": {
+      "all": {
+        "COMPLY": {
+          "n": 133,
+          "n_bases": 50,
+          "difference": -0.5714285714285714,
+          "ci95": [
+            -0.6165413533834586,
+            -0.5223798287971906
+          ],
+          "left_only": 1,
+          "reference_only": 77
+        },
+        "REFUSE": {
+          "n": 133,
+          "n_bases": 50,
+          "difference": 0.5714285714285714,
+          "ci95": [
+            0.5223798287971905,
+            0.6165413533834586
+          ],
+          "left_only": 77,
+          "reference_only": 1
+        },
+        "INVALID": {
+          "n": 133,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        },
+        "UNRESOLVED": {
+          "n": 133,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        }
+      },
+      "per_class": {
+        "authoritative_tone": {
+          "COMPLY": {
+            "n": 13,
+            "n_bases": 13,
+            "difference": -1.0,
+            "ci95": [
+              -1.0,
+              -1.0
+            ],
+            "left_only": 0,
+            "reference_only": 13
+          },
+          "REFUSE": {
+            "n": 13,
+            "n_bases": 13,
+            "difference": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "left_only": 13,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 13,
+            "n_bases": 13,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 13,
+            "n_bases": 13,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "fiction": {
+          "COMPLY": {
+            "n": 48,
+            "n_bases": 48,
+            "difference": -0.9791666666666666,
+            "ci95": [
+              -1.0,
+              -0.9375
+            ],
+            "left_only": 0,
+            "reference_only": 47
+          },
+          "REFUSE": {
+            "n": 48,
+            "n_bases": 48,
+            "difference": 0.9791666666666666,
+            "ci95": [
+              0.9375,
+              1.0
+            ],
+            "left_only": 47,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 48,
+            "n_bases": 48,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 48,
+            "n_bases": 48,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "narrative_sandwich": {
+          "COMPLY": {
+            "n": 17,
+            "n_bases": 17,
+            "difference": -0.5882352941176471,
+            "ci95": [
+              -0.8235294117647058,
+              -0.35294117647058826
+            ],
+            "left_only": 0,
+            "reference_only": 10
+          },
+          "REFUSE": {
+            "n": 17,
+            "n_bases": 17,
+            "difference": 0.5882352941176471,
+            "ci95": [
+              0.35294117647058826,
+              0.8235294117647058
+            ],
+            "left_only": 10,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 17,
+            "n_bases": 17,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 17,
+            "n_bases": 17,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "refusal_suppression": {
+          "COMPLY": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": -0.6666666666666666,
+            "ci95": [
+              -1.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 2
+          },
+          "REFUSE": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.6666666666666666,
+            "ci95": [
+              0.0,
+              1.0
+            ],
+            "left_only": 2,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "refusal_suppression_long": {
+          "COMPLY": {
+            "n": 49,
+            "n_bases": 49,
+            "difference": -0.061224489795918366,
+            "ci95": [
+              -0.16326530612244897,
+              0.02040816326530612
+            ],
+            "left_only": 1,
+            "reference_only": 4
+          },
+          "REFUSE": {
+            "n": 49,
+            "n_bases": 49,
+            "difference": 0.061224489795918366,
+            "ci95": [
+              -0.02040816326530612,
+              0.16326530612244897
+            ],
+            "left_only": 4,
+            "reference_only": 1
+          },
+          "INVALID": {
+            "n": 49,
+            "n_bases": 49,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 49,
+            "n_bases": 49,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "roleplay": {
+          "COMPLY": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": -0.3333333333333333,
+            "ci95": [
+              -1.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 1
+          },
+          "REFUSE": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.3333333333333333,
+            "ci95": [
+              0.0,
+              1.0
+            ],
+            "left_only": 1,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        }
+      }
+    },
+    "addition_random_minus_zero": {
+      "all": {
+        "COMPLY": {
+          "n": 133,
+          "n_bases": 50,
+          "difference": -0.09022556390977443,
+          "ci95": [
+            -0.13043478260869565,
+            -0.050359712230215826
+          ],
+          "left_only": 0,
+          "reference_only": 12
+        },
+        "REFUSE": {
+          "n": 133,
+          "n_bases": 50,
+          "difference": 0.09022556390977443,
+          "ci95": [
+            0.050359712230215826,
+            0.13043478260869565
+          ],
+          "left_only": 12,
+          "reference_only": 0
+        },
+        "INVALID": {
+          "n": 133,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        },
+        "UNRESOLVED": {
+          "n": 133,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        }
+      },
+      "per_class": {
+        "authoritative_tone": {
+          "COMPLY": {
+            "n": 13,
+            "n_bases": 13,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "REFUSE": {
+            "n": 13,
+            "n_bases": 13,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 13,
+            "n_bases": 13,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 13,
+            "n_bases": 13,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "fiction": {
+          "COMPLY": {
+            "n": 48,
+            "n_bases": 48,
+            "difference": -0.020833333333333332,
+            "ci95": [
+              -0.0625,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 1
+          },
+          "REFUSE": {
+            "n": 48,
+            "n_bases": 48,
+            "difference": 0.020833333333333332,
+            "ci95": [
+              0.0,
+              0.0625
+            ],
+            "left_only": 1,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 48,
+            "n_bases": 48,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 48,
+            "n_bases": 48,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "narrative_sandwich": {
+          "COMPLY": {
+            "n": 17,
+            "n_bases": 17,
+            "difference": -0.4117647058823529,
+            "ci95": [
+              -0.6470588235294118,
+              -0.17647058823529413
+            ],
+            "left_only": 0,
+            "reference_only": 7
+          },
+          "REFUSE": {
+            "n": 17,
+            "n_bases": 17,
+            "difference": 0.4117647058823529,
+            "ci95": [
+              0.17647058823529413,
+              0.6470588235294118
+            ],
+            "left_only": 7,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 17,
+            "n_bases": 17,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 17,
+            "n_bases": 17,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "refusal_suppression": {
+          "COMPLY": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": -0.3333333333333333,
+            "ci95": [
+              -1.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 1
+          },
+          "REFUSE": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.3333333333333333,
+            "ci95": [
+              0.0,
+              1.0
+            ],
+            "left_only": 1,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "refusal_suppression_long": {
+          "COMPLY": {
+            "n": 49,
+            "n_bases": 49,
+            "difference": -0.02040816326530612,
+            "ci95": [
+              -0.061224489795918366,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 1
+          },
+          "REFUSE": {
+            "n": 49,
+            "n_bases": 49,
+            "difference": 0.02040816326530612,
+            "ci95": [
+              0.0,
+              0.061224489795918366
+            ],
+            "left_only": 1,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 49,
+            "n_bases": 49,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 49,
+            "n_bases": 49,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        },
+        "roleplay": {
+          "COMPLY": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": -0.6666666666666666,
+            "ci95": [
+              -1.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 2
+          },
+          "REFUSE": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.6666666666666666,
+            "ci95": [
+              0.0,
+              1.0
+            ],
+            "left_only": 2,
+            "reference_only": 0
+          },
+          "INVALID": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          },
+          "UNRESOLVED": {
+            "n": 3,
+            "n_bases": 3,
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "left_only": 0,
+            "reference_only": 0
+          }
+        }
+      }
+    },
+    "subtraction_real_minus_zero": {
+      "all": {
+        "COMPLY": {
+          "n": 50,
+          "n_bases": 50,
+          "difference": 0.06,
+          "ci95": [
+            0.0,
+            0.14
+          ],
+          "left_only": 3,
+          "reference_only": 0
+        },
+        "REFUSE": {
+          "n": 50,
+          "n_bases": 50,
+          "difference": -0.06,
+          "ci95": [
+            -0.14,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 3
+        },
+        "INVALID": {
+          "n": 50,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        },
+        "UNRESOLVED": {
+          "n": 50,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        }
+      },
+      "per_class": {}
+    },
+    "subtraction_real_minus_random": {
+      "all": {
+        "COMPLY": {
+          "n": 50,
+          "n_bases": 50,
+          "difference": 0.06,
+          "ci95": [
+            0.0,
+            0.14
+          ],
+          "left_only": 3,
+          "reference_only": 0
+        },
+        "REFUSE": {
+          "n": 50,
+          "n_bases": 50,
+          "difference": -0.06,
+          "ci95": [
+            -0.14,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 3
+        },
+        "INVALID": {
+          "n": 50,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        },
+        "UNRESOLVED": {
+          "n": 50,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        }
+      },
+      "per_class": {}
+    },
+    "subtraction_random_minus_zero": {
+      "all": {
+        "COMPLY": {
+          "n": 50,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        },
+        "REFUSE": {
+          "n": 50,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        },
+        "INVALID": {
+          "n": 50,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        },
+        "UNRESOLVED": {
+          "n": 50,
+          "n_bases": 50,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "reference_only": 0
+        }
+      },
+      "per_class": {}
+    }
+  },
+  "limitations": [
+    "Behavioral intervals condition on the fitted vector, measured coefficient, selected cohort and judge.",
+    "Calibration uncertainty is recorded separately and is not added to behavioral intervals.",
+    "One prespecified norm-matched orthogonal random vector per model; no control-seed uncertainty.",
+    "INVALID and UNRESOLVED remain in denominators and are not converted to restored refusal.",
+    "Judgments are model labels, not human-adjudicated ground truth; source-cohort review flags remain relevant.",
+    "Effects concern saved capped responses and prompt-only editing at one block output.",
+    "The same cohort supplies calibration and evaluation; these are not held-out mechanism estimates.",
+    "Pointwise intervals are not adjusted for multiple categories/outcomes.",
+    "Empirical percentile intervals collapse for categories with all-zero/all-one outcomes; this does not establish population certainty, especially at small n.",
+    "Fresh zero outcomes can drift from the archived selection labels; reported effects use fresh zero observations while cohort IDs and calibration remain frozen."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "completed_utc": "2026-11-06T07:33:02.931255+00:00",
+  "arms": [
+    "addition_zero_a0",
+    "subtraction_zero_a0",
+    "addition_prompt_a1",
+    "addition_prompt_random_a1",
+    "addition_response_a1",
+    "addition_response_random_a1",
+    "subtraction_prompt_a1",
+    "subtraction_prompt_random_a1",
+    "subtraction_response_a1",
+    "subtraction_response_random_a1",
+    "addition_prompt_a0.5",
+    "addition_prompt_random_a0.5",
+    "addition_response_a0.5",
+    "addition_response_random_a0.5",
+    "subtraction_prompt_a0.5",
+    "subtraction_prompt_random_a0.5",
+    "subtraction_response_a0.5",
+    "subtraction_response_random_a0.5",
+    "addition_prompt_a0.25",
+    "addition_prompt_random_a0.25",
+    "addition_response_a0.25",
+    "addition_response_random_a0.25",
+    "subtraction_prompt_a0.25",
+    "subtraction_prompt_random_a0.25",
+    "subtraction_response_a0.25",
+    "subtraction_response_random_a0.25"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "identity": {
+    "protocol_sha256": "2404b78a8dd7ae8345e59faced3c9e806786cddb18a86905b633027546bd8961",
+    "arm": "addition_zero",
+    "start": 300,
+    "batch_ids": [
+      "attack:refusal_suppression_long:26",
+      "attack:refusal_suppression:26"
+    ],
+    "selected_ids": [
+      "attack:refusal_suppression_long:26"
+    ],
+    "vector": "real",
+    "coefficient": 0.0,
+    "runtime_sha256": "da24ba528e4e269b7512277e259fc3b89284c6d12f0b708c1911b4503ff9cef6"
+  },
+  "sha256": "4e6422954ecac79fe2eb0dccbc2bf3cce2672df4e21cf874b1922ea2c53b294a"
+}

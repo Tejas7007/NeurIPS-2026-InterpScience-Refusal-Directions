@@ -1,0 +1,18 @@
+{
+  "verified_utc": "2026-09-13T00:29:29.911886+00:00",
+  "models": {
+    "gemma-3-4b": {
+      "n_dot_products": 27676,
+      "max_abs_recompute_error": 2.086162567138672e-07,
+      "canonical_max_abs_difference": 2.3283064365386963e-09,
+      "original_artifacts_and_source_inputs_unchanged": true
+    },
+    "qwen3-4b": {
+      "n_dot_products": 29304,
+      "max_abs_recompute_error": 7.275957614183426e-11,
+      "canonical_max_abs_difference": 5.684341886080801e-13,
+      "original_artifacts_and_source_inputs_unchanged": true
+    }
+  },
+  "source_and_figure_hashes_verified": true
+}

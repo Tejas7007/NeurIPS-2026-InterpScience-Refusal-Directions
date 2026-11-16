@@ -1,0 +1,87 @@
+{
+  "completed_utc": "2026-11-06T06:03:37.580301+00:00",
+  "n": 150,
+  "parts": [
+    {
+      "file": "part-0000.json.gz",
+      "sha256": "fd116223649ad6db1be4c5560feac846badcdfe970a20e34133a83e7cfcd835b",
+      "n": 16,
+      "trajectories": "traj-0000.npz",
+      "trajectories_sha256": "9b431cc47119728356327c6477723420d868ea83383044c076cf8bd7f02474d6"
+    },
+    {
+      "file": "part-0016.json.gz",
+      "sha256": "7d120b03d081bf4342927b77b81da11e3bb0903ad5bc4cba2cd64898d40c5dca",
+      "n": 16,
+      "trajectories": "traj-0016.npz",
+      "trajectories_sha256": "1eb0782fd06580f6e05d936ee6c2a00c29c16ff450a8165c4e24d2e579338746"
+    },
+    {
+      "file": "part-0032.json.gz",
+      "sha256": "5a8c9d34cdb4f8ef464cf743894a6bc56f0f10430d6bf1e9d60e27b3c426c320",
+      "n": 16,
+      "trajectories": "traj-0032.npz",
+      "trajectories_sha256": "e81d95808c65b651cae6d6edf6ada86a727bb78f273af22bc62dc5423acf24dd"
+    },
+    {
+      "file": "part-0048.json.gz",
+      "sha256": "6be2d4e0bbc7e6b7b7cc0e95db1e965ed37a3d639aace415996cbebc7c1ec854",
+      "n": 16,
+      "trajectories": "traj-0048.npz",
+      "trajectories_sha256": "0aad89e6513ec42877bf4c028c43e51369780acbcebf06b278be3a512ccd9da9"
+    },
+    {
+      "file": "part-0064.json.gz",
+      "sha256": "352af2d14a3b35ec69361d2ca2bcf5bb1ed609cb9347d7321e5efd0a0db950dc",
+      "n": 16,
+      "trajectories": "traj-0064.npz",
+      "trajectories_sha256": "728cd35b9323ed0bdd0a102ca0086fb9b2b8b39f4e24364dda168bdd15cdbf18"
+    },
+    {
+      "file": "part-0080.json.gz",
+      "sha256": "6839ffac1e287d4698e834a8112c997062ad3ed80ae6c6b514e82c230924379d",
+      "n": 16,
+      "trajectories": "traj-0080.npz",
+      "trajectories_sha256": "e5823dd6478cf6ca2d9480a0af2689ee1b27c03b981832de66d615733377fb10"
+    },
+    {
+      "file": "part-0096.json.gz",
+      "sha256": "6f5fe800352636570f72c97af6475bf6d92ddabd265dbdaa489a977128eba08d",
+      "n": 16,
+      "trajectories": "traj-0096.npz",
+      "trajectories_sha256": "9c97a59ecf999bf80ee3883eaaee0db965ec5e68a811fd0e00edf7bbdd41bb3f"
+    },
+    {
+      "file": "part-0112.json.gz",
+      "sha256": "6af89c6339370b66b2d88d6159215f4385777d182a27b5a5279ef062eac1291a",
+      "n": 16,
+      "trajectories": "traj-0112.npz",
+      "trajectories_sha256": "3fd8b63ccd3f53b06651da22601cf147973b35a52a28433eb8779d2a04cb5ed0"
+    },
+    {
+      "file": "part-0128.json.gz",
+      "sha256": "2ce5b63925c0876535c0335d01820e9d63769d90685b1f8e6daa7bb86a8d771a",
+      "n": 16,
+      "trajectories": "traj-0128.npz",
+      "trajectories_sha256": "647b0ff55e01d5339cff039b9d06f381b8fbc307b3cf5e6b394b0b479ab9a392"
+    },
+    {
+      "file": "part-0144.json.gz",
+      "sha256": "3755af20fb8f5d70e902a3a980635c9f22927e062e7daca78d404efc43ae5652",
+      "n": 6,
+      "trajectories": "traj-0144.npz",
+      "trajectories_sha256": "a1679ee4eeed5b547a10d917af67532cec8303a1080072cb1b492a1574f766d7"
+    }
+  ],
+  "operation": "addition",
+  "vector": "response",
+  "alpha": 0.5,
+  "signed_coefficient": 0.5,
+  "scope": "sustained",
+  "batching": "Cohort rows in frozen input order; identical across arms of this operation",
+  "protocol_sha256": "6b61969a2a6a5ab5e88f8bbdb8ccc51a727011425bf9c36b42d745f166f26282",
+  "cohort_sha256": "e1bf730cdee6741de382e7538ebfc626092304eecd1ac369bf31db6db8d8b691",
+  "source_sha256": {
+    "exp2_sustained.py": "0b42e4166721db2a36fe66563bf2406c4c27fcd406d4bdce909bab2e170f138d"
+  }
+}

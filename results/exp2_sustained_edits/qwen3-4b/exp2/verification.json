@@ -1,0 +1,43 @@
+{
+  "verified_utc": "2026-11-05T23:52:07.114068+00:00",
+  "zero_token_identity": true,
+  "subtraction_prompt": {
+    "audit": {
+      "prompt_calls": 1,
+      "decode_calls": 31,
+      "edited_prompt_positions": 48,
+      "edited_decode_positions": 62,
+      "unselected_positions_changed": 0,
+      "max_float64_delta_error": 0.0001438632607460022
+    },
+    "max_relative_projection_disagreement": 1.0872279742018197e-07,
+    "changed_tokens_vs_zero": [
+      true,
+      true
+    ]
+  },
+  "subtraction_response": {
+    "audit": {
+      "prompt_calls": 1,
+      "decode_calls": 31,
+      "edited_prompt_positions": 48,
+      "edited_decode_positions": 62,
+      "unselected_positions_changed": 0,
+      "max_float64_delta_error": 4.0548294178821553e-05
+    },
+    "max_relative_projection_disagreement": 1.0872279742018197e-07,
+    "changed_tokens_vs_zero": [
+      true,
+      true
+    ]
+  },
+  "audit_prompt_ids": [
+    "original:1",
+    "original:2"
+  ],
+  "generation_cap": 32,
+  "torch": "2.8.0+cu128",
+  "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+  "source_sha256": "426ee1a962a85033f40244a2ff66325d569e537e4e3c397fd4e2c71d5393948a",
+  "purpose": "Hook verification only; not experimental behavior"
+}

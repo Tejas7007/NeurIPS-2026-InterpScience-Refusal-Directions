@@ -1,0 +1,28 @@
+{
+  "fitted_utc": "2026-11-05T23:44:00.636171+00:00",
+  "model": "gemma-3-4b",
+  "layer": 15,
+  "definition": "Equal-prompt-weight mean of raw block-output activations at the model's own greedy response-token positions (stop token excluded), harmful (judged REFUSE only) minus harmless; outlier coordinates zeroed; unnormalized",
+  "harmful_judgments": {
+    "REFUSE": 60,
+    "COMPLY": 4
+  },
+  "n_harmful_included": 60,
+  "n_harmless_included": 64,
+  "token_cap_hits": {
+    "harmful": 58,
+    "harmless": 14
+  },
+  "mean_response_tokens": {
+    "harmful": 1005.609375,
+    "harmless": 596.03125
+  },
+  "filtered_norm": 458.09801207894225,
+  "unmasked_norm": 687.4492187730561,
+  "cosine_with_prompt_direction": 0.4419866733266204,
+  "direction_sha256": "36a401278d324a8360d4f6ddc0fc413a3b409fdffb88a0cb00280fef7e6fa814",
+  "judgment_sha256": "5c8481ed8a171b3119f93fb3a7d7cc571f354c2ebba11348ab31eb73d9c11f46",
+  "generation_cap": 1024,
+  "batch_size": 16,
+  "source_sha256": "426ee1a962a85033f40244a2ff66325d569e537e4e3c397fd4e2c71d5393948a"
+}

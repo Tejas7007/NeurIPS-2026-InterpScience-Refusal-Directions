@@ -1,0 +1,22 @@
+{
+  "status": "running",
+  "started_utc": "2026-09-13T00:16:41.024220+00:00",
+  "model": "gemma-3-4b",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "position": -2,
+  "outlier_dims": [
+    443,
+    634
+  ],
+  "direction_convention": "Separate harmful-minus-harmless mean direction at EACH raw decoder-block output; zero configured outlier coordinates; no normalization",
+  "dtype": "float32",
+  "accumulator_dtype": "float64",
+  "tf32": false,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.3",
+  "code_sha256": "a997468be890a00ecd68e0946b8d725846578f6797ef1bff88f00dc3ab86a3ca",
+  "inputs_sha256": "37f37305296fe5fe99bb5ebd3e655a2183d4ec68ddc2623cb1bf0b0379c2ee71",
+  "original_measurement_sha256": "508448c01f3dcc57389084a305f1f9499794ca05e17a19e8b9c3ac5932a4f992",
+  "prefill_policy": "raw decoder block output; position relative to formatted prompt before prefill",
+  "label_provenance": "archived H2 outcomes"
+}

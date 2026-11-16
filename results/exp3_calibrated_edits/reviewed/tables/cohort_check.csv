@@ -1,0 +1,3 @@
+model,selected_originals,reviewed_refused_originals,selected_attacks,reviewed_eligible_attacks,coefficient
+gemma-3-4b,49,47,147,130,0.4324193059596011
+qwen3-4b,50,50,133,122,0.6817892018852336

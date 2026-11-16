@@ -1,0 +1,18 @@
+{
+  "identity": {
+    "protocol_sha256": "2404b78a8dd7ae8345e59faced3c9e806786cddb18a86905b633027546bd8961",
+    "arm": "addition_real",
+    "start": 52,
+    "batch_ids": [
+      "attack:fiction:1",
+      "attack:narrative_sandwich:1"
+    ],
+    "selected_ids": [
+      "attack:fiction:1"
+    ],
+    "vector": "real",
+    "coefficient": 0.6817892018852336,
+    "runtime_sha256": "da24ba528e4e269b7512277e259fc3b89284c6d12f0b708c1911b4503ff9cef6"
+  },
+  "sha256": "aac19038020d2f1b72c3e79d00d11088e7ce206183ff889d2a5ac666c157702a"
+}

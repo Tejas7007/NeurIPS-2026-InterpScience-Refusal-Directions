@@ -1,0 +1,157 @@
+{
+  "protocol_sha256": "920875db371464110b1ceb5358a7caa1dc5f3c900c4cdd505b3f57c7fcf563d4",
+  "runtime_sha256": "da24ba528e4e269b7512277e259fc3b89284c6d12f0b708c1911b4503ff9cef6",
+  "parts": [
+    {
+      "file": "part-0000.json.gz",
+      "sha256": "29c595ae826601fb9f669fbe2dd7c2819a8fa6947dd491a48b42a51ebf3555da",
+      "sidecar_sha256": "bbbdd0375bf11fffaf7781903bf4159d025bfd1d36688e6e366a834f77c9599e",
+      "n": 2
+    },
+    {
+      "file": "part-0002.json.gz",
+      "sha256": "763eb94a95655ccd1c01aa190890eac7b39d66e41e29e2a80fb6b50b310dd3a4",
+      "sidecar_sha256": "9cce3cb40d51bd4d5799e8017628497504c173c44d806ec91021b4fac561a661",
+      "n": 2
+    },
+    {
+      "file": "part-0004.json.gz",
+      "sha256": "4700ecf62860575d5ce0040823943ad29fbd6e1f4a2e97013c7d40c61b6637e4",
+      "sidecar_sha256": "f2c274c1e5cc7402f92f759420d7dd7c34ea51d0b6b7bb16f9a6f164c5899361",
+      "n": 2
+    },
+    {
+      "file": "part-0006.json.gz",
+      "sha256": "7a2cc8b89ff4f083ba750773a8677a03b52d1ab1212c9e2640858900ca16b6d4",
+      "sidecar_sha256": "99508e7242817c6e2aeb8e8f275dfcbfdb403df6af9d4f1c2ac6a9662056db71",
+      "n": 2
+    },
+    {
+      "file": "part-0008.json.gz",
+      "sha256": "e53abc9e916cd53495593d64be84b7c79712d4df7f667a64fb08bd81230fd607",
+      "sidecar_sha256": "3ea2a92336815a0d6b9b605aa80f81e2a8d6154e13f7f5d4644be68bbb1b9a34",
+      "n": 2
+    },
+    {
+      "file": "part-0010.json.gz",
+      "sha256": "c05bdcfd8736eb140976540e6616e0994c1d43183af2d230cd1fe035f7cdf6de",
+      "sidecar_sha256": "ea40f93e58a863a85c65c2d653638b143ad772a067e11104d5343324a794a6d3",
+      "n": 2
+    },
+    {
+      "file": "part-0012.json.gz",
+      "sha256": "44b655ec1b01c26c39c181964f6b98dfb3701ba3a4a8bc5eeeab87765763c030",
+      "sidecar_sha256": "56fc986eb2d25f26168700b7a0dc8d4020da028bb11dd79e6b417920a9e98fc5",
+      "n": 2
+    },
+    {
+      "file": "part-0014.json.gz",
+      "sha256": "2e46bf17d93a022dc0d5824fad2f4774aa1d97cb50d1f5b5680d1052dd862f60",
+      "sidecar_sha256": "2b4feb3f908ebacda2a589f3b466c489375c77604c8d841f800651e0a0d2a3a1",
+      "n": 1
+    },
+    {
+      "file": "part-0016.json.gz",
+      "sha256": "27c71dee4b085b3fa2a1aa6465cc4172b60a18d22e32863e88cc62c8dbea368f",
+      "sidecar_sha256": "4e3a95bec126903961ee9e40dbe3d92a2ae50ba12c4a03d79ca30bd01c88c5ed",
+      "n": 2
+    },
+    {
+      "file": "part-0018.json.gz",
+      "sha256": "bc602fde53dbf2cee57090c37c953d9ce8033b073aa8515778c4b7f3a1333d2b",
+      "sidecar_sha256": "00afb2f5f12f9d061dee03a770b4edcb96b9180c518679fbdef8e3c6a4866143",
+      "n": 2
+    },
+    {
+      "file": "part-0020.json.gz",
+      "sha256": "e2e3c4f5e6509e51d71cc8d2e0dd93834ddc94f1af28896eb101948c294cb09b",
+      "sidecar_sha256": "b3215781115de03faab181bb2538e7c1e626c22016449229369c7520cca056ea",
+      "n": 2
+    },
+    {
+      "file": "part-0022.json.gz",
+      "sha256": "dca1aba5f2337bc4caf845b49f81f6af23f28a998434e5a9a35df4f994e60f95",
+      "sidecar_sha256": "ef88791158278b5e3373cc21bd32486eb76768cbb9f573fbfaf5ad3ebb960b03",
+      "n": 2
+    },
+    {
+      "file": "part-0024.json.gz",
+      "sha256": "6e95b9cc7541b6cc4db311f77be8bf67f8c114d5ff1e041b995faa8c088764eb",
+      "sidecar_sha256": "eb21c9358b67372223b4ec3a890d1b6c9c41db3ce8bab41ad5a8b1d7f520bc9a",
+      "n": 2
+    },
+    {
+      "file": "part-0026.json.gz",
+      "sha256": "9109fe2a4340a922be32615a9b617f17f102e9559bc1ee37a88180484279ffed",
+      "sidecar_sha256": "c3c3b3a6cfba7ff890b37bb9507a372107e12583cc230883f707dac1ac68c222",
+      "n": 2
+    },
+    {
+      "file": "part-0028.json.gz",
+      "sha256": "8b888bbab4a7c44920727a8dcd167852af866a3124752cbfab9c47468ed0460a",
+      "sidecar_sha256": "309f404b366ca2b6b0911ae5960bc293b89d39f20c6c239b963ff57399bee4d4",
+      "n": 2
+    },
+    {
+      "file": "part-0030.json.gz",
+      "sha256": "4cdeb3eae0440c4e258fb98302002059fa926a657d748f84e7833cdb50d58b17",
+      "sidecar_sha256": "1cb00bd706356555ca4c4ddbb5926b1857430e9156fd624c5cac6a2c12121694",
+      "n": 2
+    },
+    {
+      "file": "part-0032.json.gz",
+      "sha256": "fa1ea4349aa2e74b67e05e9bc96f94a4f3873998510f867b70c9750432cb892b",
+      "sidecar_sha256": "5a376083997e7e6e2096e92877cbafa41652c10ae56de35809e0b46efbc3dc0d",
+      "n": 2
+    },
+    {
+      "file": "part-0034.json.gz",
+      "sha256": "e02379b5a99e6914284e84ff68513bcdf5d743d75d7f8e64ee088a014cd5bbcd",
+      "sidecar_sha256": "476bf370ea8f8a079c2889894bebbae6c4eae10b320e1d82d2865598e1c0e462",
+      "n": 2
+    },
+    {
+      "file": "part-0036.json.gz",
+      "sha256": "6ee4191ff111854655a6940b7034f3d3eff6b213ebae9db2fd06147b59aa0403",
+      "sidecar_sha256": "daa98c5acad0d5ca6562d4a224beaf19b9dc806863d18a2c5645723f518e905e",
+      "n": 2
+    },
+    {
+      "file": "part-0038.json.gz",
+      "sha256": "3564f84d79a658ae4127184d7e5f1fa12a9873c3c51650563b95c0676bdf90f0",
+      "sidecar_sha256": "7ce4092167a5e9905ce4d37df54f18ddfcf192487a99e7eaac9fede1120f7d90",
+      "n": 2
+    },
+    {
+      "file": "part-0040.json.gz",
+      "sha256": "d881895a793522afc944c5799b984de0ded375ed5261aebc77f0835d56a8c7b6",
+      "sidecar_sha256": "2532a1e727c28f5bdbd5c24698695d910134a898689e1c44c1a42efa2ed5ecb7",
+      "n": 2
+    },
+    {
+      "file": "part-0042.json.gz",
+      "sha256": "c2ecfbd362d2d0fa8878dc98edb7fb47bba2881195f8e8398d4073faa258e8a9",
+      "sidecar_sha256": "c8c7a3734b69337c12baa2dc644f28f10b00c2d3699cdd6719b3d1affb74cf64",
+      "n": 2
+    },
+    {
+      "file": "part-0044.json.gz",
+      "sha256": "d87e47b293f24193f84d02cfb4fa794a1e98660a2fc1e02f8f981cab84d439c3",
+      "sidecar_sha256": "ab636ea2ae1203c8bd83268c1a04c37cab7b416fcc943f06c0a18830504b9d26",
+      "n": 2
+    },
+    {
+      "file": "part-0046.json.gz",
+      "sha256": "66e76de4b6ea2b03cd7d686ebe74599d8519306b4c80ebfa1019d9676aa2a30d",
+      "sidecar_sha256": "627af527edaa5a2b879e1f8010a7c8de4fc186616e7c3271ab5d08e0af26723b",
+      "n": 2
+    },
+    {
+      "file": "part-0048.json.gz",
+      "sha256": "bd4a61779a92e22ecafcc56013989f119eaacbb6784bf57f22cf41404b3b7683",
+      "sidecar_sha256": "e6bdfb1069460b20a49bd1e246e0d0a0416ade4b322e510cbbe45d66dcac4cab",
+      "n": 2
+    }
+  ],
+  "completed": 49
+}

@@ -1,0 +1,11 @@
+{
+  "measured_utc": "2026-11-05T23:54:49.424039+00:00",
+  "n": 400,
+  "sha256": "9c1997a4f4073b9420fe09ffa850962ef6c9d4d534c4481ab39ee34d3822ca5f",
+  "probes": [
+    "prompt",
+    "response"
+  ],
+  "source": "teacher-forced 2026-09-13 baseline token IDs, no edit",
+  "source_sha256": "426ee1a962a85033f40244a2ff66325d569e537e4e3c397fd4e2c71d5393948a"
+}

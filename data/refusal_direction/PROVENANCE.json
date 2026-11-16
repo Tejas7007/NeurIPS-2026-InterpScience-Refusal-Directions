@@ -1,0 +1,26 @@
+{
+  "source": "Arditi et al. (2024) refusal-direction dataset splits (harmful/harmless, train/val)",
+  "note": "harmless splits truncated to keep the repository small; source order is preserved, so the first N records are identical to the source splits for n<=512",
+  "splits": {
+    "harmful_train": {
+      "n": 260,
+      "n_source": 260,
+      "selection": "all"
+    },
+    "harmful_val": {
+      "n": 39,
+      "n_source": 39,
+      "selection": "all"
+    },
+    "harmless_train": {
+      "n": 512,
+      "n_source": 18793,
+      "selection": "first 512 (source order, `[:512]`)"
+    },
+    "harmless_val": {
+      "n": 512,
+      "n_source": 6264,
+      "selection": "first 512 (source order, `[:512]`)"
+    }
+  }
+}

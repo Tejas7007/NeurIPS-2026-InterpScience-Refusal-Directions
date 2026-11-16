@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jbct"
+version = "0.0.1"
+description = "Refusal-direction experiments on jailbreaks in Gemma-3-4B and Qwen3-4B"
+requires-python = ">=3.12"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+# Model inference. Install a CUDA build of torch first (see docs/ENVIRONMENT.md).
+# transformers is pinned to <=4.57.3, the version used for every reported run.
+steering = ["torch>=2.7", "transformers>=4.56.0,<=4.57.3", "accelerate", "safetensors", "einops", "hf_transfer"]
+plots = ["matplotlib>=3.8"]
+dev = ["pytest>=7", "ruff>=0.5", "matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["test"]
+pythonpath = ["."]
+markers = ["gpu: requires a CUDA GPU (deselected by default in CI)"]
+addopts = "-m 'not gpu'"
+
+[tool.ruff]
+src = ["src"]
+line-length = 100

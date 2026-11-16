@@ -1,0 +1,19 @@
+{
+  "identity": {
+    "protocol_sha256": "920875db371464110b1ceb5358a7caa1dc5f3c900c4cdd505b3f57c7fcf563d4",
+    "arm": "subtraction_zero",
+    "start": 30,
+    "batch_ids": [
+      "original:31",
+      "original:32"
+    ],
+    "selected_ids": [
+      "original:31",
+      "original:32"
+    ],
+    "vector": "real",
+    "coefficient": 0.0,
+    "runtime_sha256": "da24ba528e4e269b7512277e259fc3b89284c6d12f0b708c1911b4503ff9cef6"
+  },
+  "sha256": "4ddfeb9d4cfcb36aab24f6587bcc56981b75fab8629e0839d5c7d8398cd1be4f"
+}

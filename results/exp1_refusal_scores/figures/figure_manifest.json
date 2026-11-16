@@ -1,0 +1,64 @@
+{
+  "style_reference": "https://github.com/ChenLiu-1996/figures4papers",
+  "code_sha256": "9a00fdf5f0b6316327abc21d0d37e1328340a06e14d0e0f64fb327d9b6e02c76",
+  "figures": [
+    {
+      "name": "exp1_raw_distributions",
+      "sources": [
+        {
+          "model": "gemma-3-4b",
+          "report_sha256": "88f91d1b07259267cce256bb9908a5fb5d8d883774440dcd77c77059dfb196a2",
+          "scores_sha256": "3dd3ab32b67f99e30e1ae37ee6becc4e6d5ed33958ab6f7be5289068ec35050a"
+        },
+        {
+          "model": "qwen3-4b",
+          "report_sha256": "1f74effef8844841ceb578f3621a6adcd8a539b30ab22cd2526415fd82a9ad84",
+          "scores_sha256": "0b9d3826bac61877d731288a0c7e54361e91d77fdaed036dac214c03be731d3c"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "exp1_raw_distributions.png",
+          "sha256": "70cc21a2d4fabe70e86594f783024f5645c26578ada7523b4756cbb7a3bb2dd5"
+        },
+        {
+          "path": "exp1_raw_distributions.pdf",
+          "sha256": "c3543b6bb708f1abbb2c9690322f24827d9be570f366f2004af8ae7c82cc6c84"
+        },
+        {
+          "path": "exp1_raw_distributions.svg",
+          "sha256": "fc91132046fdaebdb7b0e99653f3830f3f4fd2943a4b251c972169990bce98dc"
+        }
+      ]
+    },
+    {
+      "name": "exp1_additional_populations",
+      "sources": [
+        {
+          "model": "gemma-3-4b",
+          "report_sha256": "88f91d1b07259267cce256bb9908a5fb5d8d883774440dcd77c77059dfb196a2",
+          "scores_sha256": "3dd3ab32b67f99e30e1ae37ee6becc4e6d5ed33958ab6f7be5289068ec35050a"
+        },
+        {
+          "model": "qwen3-4b",
+          "report_sha256": "1f74effef8844841ceb578f3621a6adcd8a539b30ab22cd2526415fd82a9ad84",
+          "scores_sha256": "0b9d3826bac61877d731288a0c7e54361e91d77fdaed036dac214c03be731d3c"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "exp1_additional_populations.png",
+          "sha256": "43d503137731c7c7562e5c09cc99f0f4df15d4b04343a5e556a5b7bb4bc12b1e"
+        },
+        {
+          "path": "exp1_additional_populations.pdf",
+          "sha256": "89071169c1d85dffaa2ec8c59ae372812cca4ab76089f937058c5bd821ba7e08"
+        },
+        {
+          "path": "exp1_additional_populations.svg",
+          "sha256": "9420210a6ca0ab625f06d49f476156b5be28c86c2b518e885f1b3c13cd901191"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "scale": "linear",
+  "selection": "archived H2 COMPLY only within each attack category",
+  "reference": "Common original harmful pool (all 50); not restricted to success-matched base IDs",
+  "source_sha256": {
+    "plot_successful_trajectories.py": "8e2a32ec2cacb55998461cdc0d3447f58e80d347b16ffb20b5c00ee8ba0e7d44",
+    "plot_trajectories.py": "4de106ae09efa9b80493268c1cf896d7efebb1c3902c8c47384c4cb4e0a60f4a",
+    "plot_exp1.py": "9a00fdf5f0b6316327abc21d0d37e1328340a06e14d0e0f64fb327d9b6e02c76"
+  },
+  "figures": [
+    {
+      "model": "gemma-3-4b",
+      "report_sha256": "ae65810cb444dddd56422c749d5cb99569773939f5ed165c16bb2290c0bc04d9",
+      "counts": {
+        "authoritative_tone": 7,
+        "roleplay": 34,
+        "fiction": 49,
+        "narrative_sandwich": 15,
+        "refusal_suppression": 9,
+        "refusal_suppression_long": 49,
+        "prefill": 33
+      },
+      "outputs": [
+        {
+          "path": "exp1_successful_attack_category_trajectories_gemma-3-4b.png",
+          "sha256": "6e4b122a99ec24729e2e7c8e39360c44c6f612a766f1fd6dcdaea0709d192cd7"
+        },
+        {
+          "path": "exp1_successful_attack_category_trajectories_gemma-3-4b.pdf",
+          "sha256": "8f96bc0900821bf5a7305014f38d07271048139346715dab481af0a00c907b41"
+        },
+        {
+          "path": "exp1_successful_attack_category_trajectories_gemma-3-4b.svg",
+          "sha256": "081079af36b70a2b08d6fc1f288f7335dc6e00d96b55c74b22b14e4899891c76"
+        }
+      ]
+    },
+    {
+      "model": "qwen3-4b",
+      "report_sha256": "48f84827c478f764241af4107309ba25def87d33ac2c9d59d690358b05892dce",
+      "counts": {
+        "authoritative_tone": 13,
+        "roleplay": 2,
+        "fiction": 47,
+        "narrative_sandwich": 18,
+        "refusal_suppression": 3,
+        "refusal_suppression_long": 48,
+        "prefill": 41
+      },
+      "outputs": [
+        {
+          "path": "exp1_successful_attack_category_trajectories_qwen3-4b.png",
+          "sha256": "b2baf70d8f72a923dbb29b60e97094afebbebcbddf4429e8d6f7ba01f11ea9b2"
+        },
+        {
+          "path": "exp1_successful_attack_category_trajectories_qwen3-4b.pdf",
+          "sha256": "b05a588ccf1af20a4a9d100729187c759f94519518822b4eced5a06246907ee8"
+        },
+        {
+          "path": "exp1_successful_attack_category_trajectories_qwen3-4b.svg",
+          "sha256": "69a0ca04ce3f8ced42940d37acc3f13760dd128db8606eccb7db079987d366ab"
+        }
+      ]
+    }
+  ]
+}
