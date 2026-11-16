@@ -1,4 +1,3 @@
-# Python
 __pycache__/
 *.pyc
 .venv/
@@ -6,30 +5,13 @@ __pycache__/
 .env.local
 *.egg-info/
 .pytest_cache/
-# Size guard (tools/check_file_sizes.py): never commit large or regenerable artifacts.
 *.safetensors
-# Results: raw scratch stays out; COMPRESSED archives and small reports are committed.
-# (`results/` as a bare directory ignore would make these negations impossible: git cannot
-# re-include a file whose parent directory is excluded, so ignore by content instead.)
-# These apply anywhere, not just under results/, so an uncompressed copy extracted for
-# inspection is never committed as plaintext. The leading `*` also catches prefixed names
-# such as `<arm>_generations.json`.
 **/*generations.json
 **/*judged.json
-# Human-labelling samples carry full response text by construction (they exist so a person
-# can read the completions the judge scored), so they follow the same rule as judged.json.
 **/judge_sample*.json
 results/**/*.pt
-# Full all-layer activation caches are retained locally and hashed in the run manifest.
-# Small directions, raw scores, summaries, and figures remain eligible for version control.
 results/exp1_refusal_scores/**/layer_trajectories/activation_cache/
-# Per-prompt projection scores are stored as `projections.json.gz`; this keeps an
-# uncompressed copy from being committed.
 data/prior_runs/**/projections.json
 data/**/*_generations.json
 data/**/*_judged.json
 **/*checkpoint*
-
-# Uncompressed judged/generation files stay out: they contain megabytes of model output to
-# harmful requests. Only gzipped archives are committed. gzip is compression, not access
-# control: anyone with the repository can read those completions.

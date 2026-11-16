@@ -12,4 +12,4 @@ jobs:
           python-version: "3.12"
       - run: pip install -e ".[dev]"
       - run: ruff check src test tools
-      - run: pytest -v            # -m 'not gpu' via addopts
+      - run: pytest -v

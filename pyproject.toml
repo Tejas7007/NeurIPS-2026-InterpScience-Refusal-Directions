@@ -10,8 +10,6 @@ requires-python = ">=3.12"
 dependencies = ["numpy"]
 
 [project.optional-dependencies]
-# Model inference. Install a CUDA build of torch first (see docs/ENVIRONMENT.md).
-# transformers is pinned to <=4.57.3, the version used for every reported run.
 steering = ["torch>=2.7", "transformers>=4.56.0,<=4.57.3", "accelerate", "safetensors", "einops", "hf_transfer"]
 plots = ["matplotlib>=3.8"]
 dev = ["pytest>=7", "ruff>=0.5", "matplotlib>=3.8"]
